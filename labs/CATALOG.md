@@ -191,6 +191,33 @@ Ocho laboratorios adicionales de la [especialización de seguridad y custodia](.
 | LE7 | Análisis de flujos entre múltiples direcciones | `pnpm lab:le7` | [ver](../especializacion-seguridad-custodia/laboratorios/LE7-flujos-multidireccion.md) |
 | LE8 | Monitor de riesgos para custodios | `pnpm lab:le8` | [ver](../especializacion-seguridad-custodia/laboratorios/LE8-monitor-riesgos-custodio.md) |
 
+## Prácticas de criptografía aplicada (CA01–CA20)
+
+Veinte prácticas adicionales de [criptografía aplicada](../criptografia-aplicada/README.md). Como LE1–LE8, **no alteran** la numeración 01–91.
+
+| Práctica | Tema | Comando | Unidad |
+|---|---|---|---|
+| CA01 | hashes | `pnpm lab:ca01` | [ver](../criptografia-aplicada/01-hashes-y-autenticacion.md) |
+| CA02 | HMAC | `pnpm lab:ca02` | [ver](../criptografia-aplicada/01-hashes-y-autenticacion.md) |
+| CA03 | AES-256-GCM | `pnpm lab:ca03` | [ver](../criptografia-aplicada/02-cifrado-autenticado.md) |
+| CA04 | ChaCha20-Poly1305 | `pnpm lab:ca04` | [ver](../criptografia-aplicada/02-cifrado-autenticado.md) |
+| CA05 | HPKE | `pnpm lab:ca05` | [ver](../criptografia-aplicada/03-hibrido-y-derivacion.md) |
+| CA06 | Argon2id y derivación | `pnpm lab:ca06` | [ver](../criptografia-aplicada/03-hibrido-y-derivacion.md) |
+| CA07 | aleatoriedad | `pnpm lab:ca07` | [ver](../criptografia-aplicada/02-cifrado-autenticado.md) |
+| CA08 | firmas | `pnpm lab:ca08` | [ver](../criptografia-aplicada/04-firmas-y-repeticion.md) |
+| CA09 | EIP-712 y replay | `pnpm lab:ca09` | [ver](../criptografia-aplicada/04-firmas-y-repeticion.md) |
+| CA10 | OWASP SCSVS | `pnpm lab:ca10` | [ver](../criptografia-aplicada/05-contratos-y-owasp.md) |
+| CA11 | datos fuera de la cadena | `pnpm lab:ca11` | [ver](../criptografia-aplicada/06-privacidad.md) |
+| CA12 | cifrado homomórfico | `pnpm lab:ca12` | [ver](../criptografia-aplicada/06-privacidad.md) |
+| CA13 | poscuántica | `pnpm lab:ca13` | [ver](../criptografia-aplicada/07-poscuantica.md) |
+| CA14 | comunicaciones | `pnpm lab:ca14` | [ver](../criptografia-aplicada/08-comunicaciones.md) |
+| CA15 | respaldos | `pnpm lab:ca15` | [ver](../criptografia-aplicada/09-claves-y-respaldos.md) |
+| CA16 | envelope encryption | `pnpm lab:ca16` | [ver](../criptografia-aplicada/09-claves-y-respaldos.md) |
+| CA17 | firma umbral | `pnpm lab:ca17` | [ver](../criptografia-aplicada/10-custodia-y-evidencia.md) |
+| CA18 | ciclo de claves | `pnpm lab:ca18` | [ver](../criptografia-aplicada/09-claves-y-respaldos.md) |
+| CA19 | autorización institucional | `pnpm lab:ca19` | [ver](../criptografia-aplicada/10-custodia-y-evidencia.md) |
+| CA20 | evidencia verificable | `pnpm lab:ca20` | [ver](../criptografia-aplicada/10-custodia-y-evidencia.md) |
+
 ---
 
 ## 🧭 Navegación

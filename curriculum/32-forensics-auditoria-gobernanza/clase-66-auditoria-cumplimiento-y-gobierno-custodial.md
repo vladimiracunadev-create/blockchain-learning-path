@@ -77,6 +77,12 @@ La gobernanza asigna quién puede contener, comunicar, reportar o solicitar una 
 
 Aplica la guía transversal [¿Y si cruzas la línea?](../../docs/y-si-cruzas-la-linea-blockchain.md) antes de proponer una intervención.
 
+## Criptografía aplicada en esta clase
+
+La auditoría revisa inventario de claves, rotaciones, accesos de emergencia y amenazas residuales.
+
+Profundiza en la [unidad 10 de criptografía aplicada](../../criptografia-aplicada/10-custodia-y-evidencia.md).
+
 ## Fuentes para comprobar y ampliar
 
 - [NIST SP 800-86, Integrating Forensic Techniques into Incident Response](https://csrc.nist.gov/pubs/sp/800/86/final)

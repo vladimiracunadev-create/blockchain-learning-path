@@ -78,6 +78,12 @@ Trabaja en entorno local, regtest, signet o testnet según corresponda. Conserva
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Compara zk-SNARK, zk-STARK, MPC y cifrado homomórfico por lo que ocultan, lo que suponen y lo que dejan visible. Practica CA12.
+
+Profundiza en la [unidad 06 de criptografía aplicada](../../criptografia-aplicada/06-privacidad.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Thaler, J., *Proofs, Arguments, and Zero-Knowledge* — <https://people.cs.georgetown.edu/jthaler/ProofsArgsAndZK.html>

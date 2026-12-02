@@ -88,6 +88,12 @@ El alcance de auditoría define repositorio, commit, entorno, técnicas permitid
 
 Aplica la guía transversal [¿Y si cruzas la línea?](../../docs/y-si-cruzas-la-linea-blockchain.md) antes de proponer una intervención.
 
+## Criptografía aplicada en esta clase
+
+Cada hallazgo necesita requisito, prueba reproducible, commit y riesgo residual; un control marcado sin evidencia no cuenta. Practica CA10.
+
+Profundiza en la [unidad 05 de criptografía aplicada](../../criptografia-aplicada/05-contratos-y-owasp.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Trail of Bits, *Building Secure Contracts* — <https://secure-contracts.com/>

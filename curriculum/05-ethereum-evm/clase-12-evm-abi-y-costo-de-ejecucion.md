@@ -75,6 +75,12 @@ Trabaja en entorno local, regtest, signet o testnet según corresponda. Conserva
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+La ABI codifica, no cifra: calldata, almacenamiento y eventos son públicos. El precompilado ecrecover no rechaza por sí solo firmas con s alto.
+
+Profundiza en la [unidad 04 de criptografía aplicada](../../criptografia-aplicada/04-firmas-y-repeticion.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Antonopoulos y Wood, *Mastering Ethereum*, caps. sobre la EVM y transacciones — <https://github.com/ethereumbook/ethereumbook>

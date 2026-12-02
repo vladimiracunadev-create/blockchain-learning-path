@@ -100,6 +100,12 @@ Vuelve al caso inicial, elige el error más peligroso y describe una comprobaci�
 
 Para aprobar debes conectar el hecho observado con el concepto correcto, descartar al menos una interpretación alternativa y redactar una conclusión cuyo alcance no exceda la prueba.
 
+## Criptografía aplicada en esta clase
+
+Las claves de secuenciador, actualización y puente son puntos críticos; planifica rotación y agilidad criptográfica.
+
+Profundiza en la [unidad 07 de criptografía aplicada](../../criptografia-aplicada/07-poscuantica.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Buterin, V., *An Incomplete Guide to Rollups* — <https://vitalik.eth.limo/general/2021/01/05/rollup.html>

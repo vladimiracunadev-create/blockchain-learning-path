@@ -1,7 +1,7 @@
 import { access, readFile, readdir } from "node:fs/promises";
 import { spawnSync } from "node:child_process";
 import { dirname, extname, join, resolve } from "node:path";
-import { classFileName } from "./curriculum-lib.mjs";
+import { classFileName, seccionCripto } from "./curriculum-lib.mjs";
 
 const required = [
   "README.md",
@@ -626,6 +626,44 @@ for (const archivo of await mdDe(ESP)) {
 
 if (espErrores.length) throw new Error(`Especialización de seguridad y custodia:\n${espErrores.join("\n")}`);
 console.log(`Especialización: ${archivosBloques.length} bloques, ${archivosLabs.length} laboratorios con ${pruebasLabs} pruebas (más ${nucleoPruebas} del núcleo), matriz de ${vistas.size} unidades (${Object.values(nivelesMatriz).join("/")}), ${preguntasEsp} preguntas y caso con ${hipotesis.length} hipótesis y ${desconocidos.length} desconocidos.`);
+
+// --- Criptografía aplicada ----------------------------------------------------
+// Vive fuera de las 91 prácticas (CA01–CA20), así que necesita su propio guardián.
+const CRIPTO = "criptografia-aplicada";
+const criptoErrores = [];
+const unidadesCripto = (await readdir(CRIPTO)).filter((n) => /^\d{2}-.*\.md$/.test(n)).sort();
+if (unidadesCripto.length !== 10) criptoErrores.push(`se esperaban 10 unidades y hay ${unidadesCripto.length}`);
+const SECCIONES_CRIPTO = ["En palabras sencillas", "Definición formal", "Ejercicios", "Errores frecuentes", "Límites de seguridad", "Casos reales", "Glosario breve", "Criterios de aceptación", "Fuentes primarias"];
+let textoUnidades = "";
+for (const nombre of unidadesCripto) {
+  const texto = await readFile(join(CRIPTO, nombre), "utf8");
+  textoUnidades += texto;
+  for (const seccion of SECCIONES_CRIPTO) {
+    if (!texto.includes(`## ${seccion}`)) criptoErrores.push(`${nombre}: falta «${seccion}»`);
+  }
+  if (!texto.includes("```mermaid")) criptoErrores.push(`${nombre}: falta un gráfico Mermaid`);
+}
+const practicasCripto = (await readdir("labs/criptografia-aplicada")).filter((n) => /^ca\d\d-.*\.mjs$/.test(n)).sort();
+if (practicasCripto.length !== 20) criptoErrores.push(`se esperaban 20 prácticas CA y hay ${practicasCripto.length}`);
+const pruebasCripto = (await Promise.all(["primitivas", "protocolos", "custodia"].map((n) => readFile(`labs/criptografia-aplicada/${n}.test.mjs`, "utf8")))).join("");
+for (const [i, nombre] of practicasCripto.entries()) {
+  const id = `CA${String(i + 1).padStart(2, "0")}`;
+  if (!nombre.startsWith(id.toLowerCase())) criptoErrores.push(`${nombre}: numeración CA no consecutiva`);
+  if (!packageJson.scripts[`lab:${id.toLowerCase()}`]?.includes(nombre)) criptoErrores.push(`package.json no define lab:${id.toLowerCase()}`);
+  if (!pruebasCripto.includes(`test("${id} `)) criptoErrores.push(`${id} no tiene pruebas`);
+  if (!textoUnidades.includes(`lab:${id.toLowerCase()}`)) criptoErrores.push(`ninguna unidad documenta lab:${id.toLowerCase()}`);
+}
+const integracion = JSON.parse(await readFile("curriculum/cripto-integracion.json", "utf8"));
+const archivosCripto = await readdir(CRIPTO);
+for (let id = 3; id <= 66; id += 1) {
+  const slug = moduleSlugs[Math.floor((id - 1) / 2)];
+  const item = classItems[id - 1];
+  const texto = await readFile(join("curriculum", slug, classFileName(item)), "utf8");
+  if (!integracion[id]) criptoErrores.push(`cripto-integracion.json: falta la clase ${id}`);
+  else if (!texto.includes(seccionCripto(integracion[id], archivosCripto))) criptoErrores.push(`clase ${id}: sección de criptografía ausente o desfasada`);
+}
+if (criptoErrores.length) throw new Error(`Criptografía aplicada:\n${criptoErrores.join("\n")}`);
+console.log(`Criptografía aplicada: ${unidadesCripto.length} unidades, ${practicasCripto.length} prácticas con pruebas y 64 clases enlazadas.`);
 
 // --- Coherencia de versión ----------------------------------------------------
 // La versión vive en el package.json raíz. Cualquier otro sitio que la declare

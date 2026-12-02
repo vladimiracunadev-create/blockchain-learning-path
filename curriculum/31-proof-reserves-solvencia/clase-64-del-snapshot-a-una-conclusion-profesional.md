@@ -68,6 +68,12 @@ Vuelve al caso inicial, elige el error más peligroso y describe una comprobaci�
 
 Para aprobar debes conectar el hecho observado con el concepto correcto, descartar al menos una interpretación alternativa y redactar una conclusión cuyo alcance no exceda la prueba.
 
+## Criptografía aplicada en esta clase
+
+Una conclusión de reservas declara qué se firmó, cuándo, con qué clave y qué quedó fuera.
+
+Profundiza en la [unidad 10 de criptografía aplicada](../../criptografia-aplicada/10-custodia-y-evidencia.md).
+
 ## Fuentes para comprobar y ampliar
 
 - [RFC 6962: Certificate Transparency y árboles Merkle](https://www.rfc-editor.org/rfc/rfc6962)

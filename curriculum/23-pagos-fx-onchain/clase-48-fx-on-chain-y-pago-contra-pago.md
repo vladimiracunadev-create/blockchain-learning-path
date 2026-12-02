@@ -132,6 +132,12 @@ Trabaja en entorno local, regtest, signet o testnet según corresponda. Conserva
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+El pago contra pago ata dos autorizaciones a una condición y un plazo; prueba la repetición y el vencimiento.
+
+Profundiza en la [unidad 10 de criptografía aplicada](../../criptografia-aplicada/10-custodia-y-evidencia.md).
+
 ## Fuentes para comprobar y ampliar
 
 - FSB — hoja de ruta del G20 para pagos transfronterizos: <https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/>

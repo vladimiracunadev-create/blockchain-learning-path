@@ -106,6 +106,12 @@ Trabaja en entorno local, regtest, signet o testnet según corresponda. Conserva
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+El piloto debe medir también rotación, recuperación y tiempo de revocación, no solo rendimiento.
+
+Profundiza en la [unidad 09 de criptografía aplicada](../../criptografia-aplicada/09-claves-y-respaldos.md).
+
 ## Fuentes para comprobar y ampliar
 
 - BIS — informes sobre tokenización y dinero digital: <https://www.bis.org/>

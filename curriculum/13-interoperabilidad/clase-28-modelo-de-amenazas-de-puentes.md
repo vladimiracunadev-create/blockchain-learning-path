@@ -72,6 +72,12 @@ Vuelve al caso inicial, elige el error más peligroso y describe una comprobaci�
 
 Para aprobar debes conectar el hecho observado con el concepto correcto, descartar al menos una interpretación alternativa y redactar una conclusión cuyo alcance no exceda la prueba.
 
+## Criptografía aplicada en esta clase
+
+En el modelo del puente, distingue validación de firmas, cuórum, replay y actualización de las claves autorizadas.
+
+Profundiza en la [unidad 04 de criptografía aplicada](../../criptografia-aplicada/04-firmas-y-repeticion.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Cosmos, documentación de IBC (Inter-Blockchain Communication) — <https://ibc.cosmos.network/>

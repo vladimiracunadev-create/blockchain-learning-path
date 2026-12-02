@@ -94,6 +94,12 @@ Vuelve al caso inicial, elige el error más peligroso y describe una comprobaci�
 
 Para aprobar debes conectar el hecho observado con el concepto correcto, descartar al menos una interpretación alternativa y redactar una conclusión cuyo alcance no exceda la prueba.
 
+## Criptografía aplicada en esta clase
+
+Los eventos y raíces permiten comprobar integridad de un índice contra la cadena; no reemplazan conservar la fuente ni prueban disponibilidad.
+
+Profundiza en la [unidad 01 de criptografía aplicada](../../criptografia-aplicada/01-hashes-y-autenticacion.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Chainlink, *Documentación* — <https://docs.chain.link/>

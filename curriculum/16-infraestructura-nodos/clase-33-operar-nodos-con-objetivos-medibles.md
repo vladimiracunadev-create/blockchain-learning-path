@@ -110,6 +110,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+El nodo guarda secretos de operación: protégelos con cifrado en reposo, permisos mínimos y claves envueltas. Practica CA16.
+
+Profundiza en la [unidad 09 de criptografía aplicada](../../criptografia-aplicada/09-claves-y-respaldos.md).
+
 ## Fuentes para comprobar y ampliar
 
 - ethereum.org — *Run a node* y *Nodes and clients*: <https://ethereum.org/developers/docs/nodes-and-clients/run-a-node/>

@@ -127,6 +127,8 @@ Las clases 57–58 lo desarrollan con una cadena sintética; LE6 lo aplica a una
 - [EIP-7702](https://eips.ethereum.org/EIPS/eip-7702) · [EIP-20 · tokens](https://eips.ethereum.org/EIPS/eip-20)
 - [NIST SP 800-86](https://csrc.nist.gov/pubs/sp/800/86/final) · [Bitcoin Developer · transacciones](https://developer.bitcoin.org/devguide/transactions.html)
 
+> 🔐 Práctica complementaria: [evidencia verificable (CA20)](../../criptografia-aplicada/10-custodia-y-evidencia.md).
+
 ## ✅ Criterio de dominio
 
 Puedes reconstruir desde un nodo qué hizo una transacción tipo 4, decodificar los registros que emitió sin confiar en un explorador, y rotular cada conclusión con su nivel de certeza.

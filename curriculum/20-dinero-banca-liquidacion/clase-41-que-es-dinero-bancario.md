@@ -99,6 +99,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+El dinero bancario se protege con autorización y registro; compara esos controles con los de una clave que mueve activos al portador.
+
+Profundiza en la [unidad 10 de criptografía aplicada](../../criptografia-aplicada/10-custodia-y-evidencia.md).
+
 ## Fuentes para comprobar y ampliar
 
 - BIS — Comité de Pagos e Infraestructuras del Mercado (CPMI), publicaciones sobre sistemas de pago y liquidación: <https://www.bis.org/committees/cpmi/overview>

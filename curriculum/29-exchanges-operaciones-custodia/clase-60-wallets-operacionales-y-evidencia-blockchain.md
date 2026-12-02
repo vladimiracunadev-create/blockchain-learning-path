@@ -73,6 +73,12 @@ Trabaja en entorno local, regtest, signet o testnet según corresponda. Conserva
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Diseña carteras caliente, templada y fría con umbrales, demora y verificación independiente de lo firmado. Practica CA17.
+
+Profundiza en la [unidad 10 de criptografía aplicada](../../criptografia-aplicada/10-custodia-y-evidencia.md).
+
 ## Fuentes para comprobar y ampliar
 
 - [Bitcoin Developer Reference](https://developer.bitcoin.org/reference/)

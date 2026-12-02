@@ -72,6 +72,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+El consenso ordena un historial; no cifra ni autentica a las personas. Separa en tu modelo de amenazas lo que garantiza la regla de elección de lo que garantiza el transporte.
+
+Profundiza en la [unidad 08 de criptografía aplicada](../../criptografia-aplicada/08-comunicaciones.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Fuente primaria: Satoshi Nakamoto, *Bitcoin: A Peer-to-Peer Electronic Cash System* — <https://bitcoin.org/bitcoin.pdf>

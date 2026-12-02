@@ -162,6 +162,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+El nonce de cuenta y el chainId de EIP-155 evitan repetir una transacción; la dirección procede de Keccak-256, que no es SHA3-256. Practica CA01 y CA09.
+
+Profundiza en la [unidad 04 de criptografía aplicada](../../criptografia-aplicada/04-firmas-y-repeticion.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Antonopoulos y Wood, *Mastering Ethereum*, caps. sobre la EVM y transacciones — <https://github.com/ethereumbook/ethereumbook>

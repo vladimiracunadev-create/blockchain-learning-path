@@ -160,6 +160,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Cada entrada demuestra autorización con una firma sobre un resumen concreto de la transacción (sighash). Compara ECDSA y Schnorr (Taproot) sin confundir firma con cifrado. Practica CA08.
+
+Profundiza en la [unidad 04 de criptografía aplicada](../../criptografia-aplicada/04-firmas-y-repeticion.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Antonopoulos, *Mastering Bitcoin*, 3.ª ed., cap. sobre transacciones y UTXO — <https://github.com/bitcoinbook/bitcoinbook>

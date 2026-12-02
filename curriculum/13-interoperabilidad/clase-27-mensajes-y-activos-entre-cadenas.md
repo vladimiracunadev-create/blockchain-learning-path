@@ -109,6 +109,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Un mensaje entre cadenas debe comprometer origen, destino, contrato y secuencia para no repetirse. Es separación de dominios aplicada.
+
+Profundiza en la [unidad 04 de criptografía aplicada](../../criptografia-aplicada/04-firmas-y-repeticion.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Cosmos, documentación de IBC (Inter-Blockchain Communication) — <https://ibc.cosmos.network/>

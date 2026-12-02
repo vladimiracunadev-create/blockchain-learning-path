@@ -80,6 +80,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Una firma de oráculo prueba quién publicó el dato, no que sea cierto. Exige antigüedad máxima, varias fuentes y separación de dominios.
+
+Profundiza en la [unidad 05 de criptografía aplicada](../../criptografia-aplicada/05-contratos-y-owasp.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Chainlink, *Documentación* — <https://docs.chain.link/>

@@ -2,7 +2,7 @@
 
 import { readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import { classFileName } from "./curriculum-lib.mjs";
+import { classFileName, seccionCripto } from "./curriculum-lib.mjs";
 
 // Genera las 66 clases desde el README de cada unidad.
 //
@@ -16,6 +16,8 @@ import { classFileName } from "./curriculum-lib.mjs";
 // registrarla como curada hace fallar `pnpm check`, en vez de perderse en la próxima
 // regeneración.
 
+const cripto = JSON.parse(await readFile("curriculum/cripto-integracion.json", "utf8"));
+const unidadesCripto = await readdir("criptografia-aplicada");
 const comprobar = process.argv.includes("--check");
 const catalog = JSON.parse(await readFile("curriculum/classes.json", "utf8"));
 const pedagogy = JSON.parse(await readFile("curriculum/pedagogy.json", "utf8"));
@@ -194,7 +196,7 @@ for (const [unitIndex, directory] of directories.entries()) {
     const next = allClasses[globalIndex + 1];
     const previousLink = previous ? `../${previous.directory}/${classFileName(previous)}` : "../../README.md";
     const nextLink = next ? `../${next.directory}/${classFileName(next)}` : "../../capstone/README.md";
-    const content = `# Clase ${item.id} · ${item.title}\n\n> **Clase independiente ${item.id} de 66** · **Nivel:** ${level} · **Fuente base:** ${sourceHeader}\n>\n> [⬅️ Clase anterior](${previousLink}) · [📚 Índice de las 66 clases](../README.md) · [🗂️ Mapa del tema](README.md) · [➡️ Clase siguiente](${nextLink})\n\n${coreSections(item, design, foundations[pairIndex], globalIndex)}\n\n## Fuentes para comprobar y ampliar\n\n${refs}\n\nConsulta además la [bibliografía razonada](../../docs/bibliografia.md), que declara procedencia y uso.\n\n## Cierre de la clase\n\nResponde otra vez la pregunta guía sin mirar notas. Si tu respuesta no menciona evidencia, supuesto y límite, todavía describe el tema pero no lo domina. Continúa solo cuando otra persona pueda reproducir tu entregable.\n`;
+    const content = `# Clase ${item.id} · ${item.title}\n\n> **Clase independiente ${item.id} de 66** · **Nivel:** ${level} · **Fuente base:** ${sourceHeader}\n>\n> [⬅️ Clase anterior](${previousLink}) · [📚 Índice de las 66 clases](../README.md) · [🗂️ Mapa del tema](README.md) · [➡️ Clase siguiente](${nextLink})\n\n${coreSections(item, design, foundations[pairIndex], globalIndex)}${cripto[item.id] ? `\n\n${seccionCripto(cripto[item.id], unidadesCripto)}` : ""}\n\n## Fuentes para comprobar y ampliar\n\n${refs}\n\nConsulta además la [bibliografía razonada](../../docs/bibliografia.md), que declara procedencia y uso.\n\n## Cierre de la clase\n\nResponde otra vez la pregunta guía sin mirar notas. Si tu respuesta no menciona evidencia, supuesto y límite, todavía describe el tema pero no lo domina. Continúa solo cuando otra persona pueda reproducir tu entregable.\n`;
     if (curadas.has(item.id)) continue;
     await escribir(join("curriculum", directory.name, classFileName(item)), content);
   }

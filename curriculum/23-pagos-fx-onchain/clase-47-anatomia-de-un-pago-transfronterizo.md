@@ -80,6 +80,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Cada tramo de un pago transfronterizo necesita canal autenticado, idempotencia y protección contra repetición.
+
+Profundiza en la [unidad 08 de criptografía aplicada](../../criptografia-aplicada/08-comunicaciones.md).
+
 ## Fuentes para comprobar y ampliar
 
 - FSB — hoja de ruta del G20 para pagos transfronterizos: <https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/>

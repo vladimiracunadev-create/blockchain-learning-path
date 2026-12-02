@@ -69,6 +69,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Formula como invariantes quién puede cambiar cada dato y qué firma se acepta una sola vez; aplícalo al registro de documentos.
+
+Profundiza en la [unidad 05 de criptografía aplicada](../../criptografia-aplicada/05-contratos-y-owasp.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Documentación de Solidity, secciones de tipos, contratos y patrones — <https://docs.soliditylang.org/>

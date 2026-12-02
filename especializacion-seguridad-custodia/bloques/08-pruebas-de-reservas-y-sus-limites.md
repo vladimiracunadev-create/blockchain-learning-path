@@ -121,6 +121,8 @@ Cuando un comunicado afirma que los fondos de los usuarios están a salvo, la le
 - [Caso FTX](../../docs/casos-reales/ftx-custodia.md) · [Caso Orionx](../../docs/casos-reales/orionx-descalce-custodia.md)
 - [TRM · incidente de Binance](https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history)
 
+> 🔐 Práctica complementaria: [hashes, compromisos y separación de dominios (CA01)](../../criptografia-aplicada/01-hashes-y-autenticacion.md).
+
 ## ✅ Criterio de dominio
 
 Puedes explicar qué acredita cada mitad de una prueba de reservas, identificar al menos cuatro formas de distorsionarla, redactar el perímetro exacto de lo que prueba, y argumentar por qué no sustituye a los controles de seguridad operativa.

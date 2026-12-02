@@ -142,6 +142,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Una respuesta RPC es una afirmación de un tercero: usa TLS, comprueba chainId y contrasta datos críticos. Lo que consultas revela información aunque viaje cifrado.
+
+Profundiza en la [unidad 08 de criptografía aplicada](../../criptografia-aplicada/08-comunicaciones.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Documentación de ethereum.org sobre dApps — <https://ethereum.org/developers/docs/dapps/>

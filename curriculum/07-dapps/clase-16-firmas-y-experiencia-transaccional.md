@@ -70,6 +70,12 @@ Vuelve al caso inicial, elige el error más peligroso y describe una comprobaci�
 
 Para aprobar debes conectar el hecho observado con el concepto correcto, descartar al menos una interpretación alternativa y redactar una conclusión cuyo alcance no exceda la prueba.
 
+## Criptografía aplicada en esta clase
+
+Antes de firmar, la persona debe leer dominio, destinatario, monto y plazo. EIP-712 estructura el mensaje; la protección contra repetición la implementa el verificador. Practica CA09.
+
+Profundiza en la [unidad 04 de criptografía aplicada](../../criptografia-aplicada/04-firmas-y-repeticion.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Documentación de ethereum.org sobre dApps — <https://ethereum.org/developers/docs/dapps/>

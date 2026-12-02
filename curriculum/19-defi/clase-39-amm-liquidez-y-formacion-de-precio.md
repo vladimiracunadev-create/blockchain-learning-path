@@ -133,6 +133,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Lo que se autoriza al operar incluye mínimos, plazo y contrato; un permiso ilimitado es una autorización financiera, no un trámite. Practica CA19.
+
+Profundiza en la [unidad 10 de criptografía aplicada](../../criptografia-aplicada/10-custodia-y-evidencia.md).
+
 ## Fuentes para comprobar y ampliar
 
 - BIS — investigación sobre finanzas descentralizadas y su estructura: <https://www.bis.org/>

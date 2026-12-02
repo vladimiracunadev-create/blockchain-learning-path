@@ -16,6 +16,7 @@ decisiones que se tomaron a partir de él. Está aquí para que cualquiera pueda
 | [Arquitectura propuesta](PROPOSED_ARCHITECTURE.md) | ¿Qué forma tiene el programa ahora y por qué esa? |
 | [Plan de migración](MIGRATION_PLAN.md) | ¿Cómo se ejecutó sin romper nada? |
 | [Rutas profesionales · auditoría 2026-10-12](PROFESSIONAL_PATHS_2026-10-12.md) | ¿Cómo se investigaron, consolidaron, mapearon e integraron roles sin duplicar el currículo? |
+| [Criptografía aplicada · auditoría 2026-12-02](CRYPTO_2026-12-02.md) | ¿Qué criptografía había, qué faltaba, qué se probó y qué riesgo queda? |
 
 ## Resumen en cinco líneas
 

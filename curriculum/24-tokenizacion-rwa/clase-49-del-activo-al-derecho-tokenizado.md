@@ -116,6 +116,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+El documento que respalda el activo se guarda cifrado fuera y en cadena va su compromiso. Practica CA11 y el proyecto de protección documental.
+
+Profundiza en la [unidad 06 de criptografía aplicada](../../criptografia-aplicada/06-privacidad.md).
+
 ## Fuentes para comprobar y ampliar
 
 - BIS — trabajos sobre tokenización de activos y su infraestructura: <https://www.bis.org/>

@@ -198,6 +198,8 @@ Prevenir y detectar son controles distintos. Para custodia, un buen mínimo:
 - [TRM · incidente de Binance](https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history)
 - [Caso del puente Ronin](../../docs/casos-reales/ronin-puente.md)
 
+> 🔐 Práctica complementaria: [firma umbral y autorización (CA17, CA19)](../../criptografia-aplicada/10-custodia-y-evidencia.md).
+
 ## ✅ Criterio de dominio
 
 Puedes dibujar una arquitectura hot, warm y cold con sus topes y cuórums, decir qué amenaza cubre cada tecnología de firma, y escribir una política de firma que rechace por defecto lo inesperado.

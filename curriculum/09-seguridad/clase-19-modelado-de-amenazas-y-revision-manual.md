@@ -139,6 +139,12 @@ El modelado de amenazas autoriza a imaginar rutas de abuso, no a ejecutarlas con
 
 Aplica la guía transversal [¿Y si cruzas la línea?](../../docs/y-si-cruzas-la-linea-blockchain.md) antes de proponer una intervención.
 
+## Criptografía aplicada en esta clase
+
+Modela amenazas con requisitos SCSVS y clasifica debilidades con SCWE, siempre sobre código y redes locales. Practica CA10.
+
+Profundiza en la [unidad 05 de criptografía aplicada](../../criptografia-aplicada/05-contratos-y-owasp.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Trail of Bits, *Building Secure Contracts* — <https://secure-contracts.com/>

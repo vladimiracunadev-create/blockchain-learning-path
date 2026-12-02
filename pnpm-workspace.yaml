@@ -1,9 +1,21 @@
 packages:
   - "apps/*"
   - "packages/*"
+  - "labs/criptografia-aplicada"
+  - "projects/proteccion-documental"
 
 onlyBuiltDependencies:
   - esbuild
   # Electron descarga su binario en un script de postinstalación; sin permitirlo,
   # `electron .` falla con un ejecutable inexistente.
   - electron
+
+# Versiones mínimas corregidas de dependencias transitivas (auditoría 2026-12-02).
+overrides:
+  "ws@<8.23.0": "^8.23.0"
+  "cross-spawn@<7.1.0": "^7.1.0"
+  "tar@<8.0.5": "^8.0.5"
+  "katex@<0.18.2": "^0.18.2"
+  "electron-builder-squirrel-windows": "26.18.0"
+  "app-builder-lib@<26.15.0": "26.18.0"
+  "builder-util-runtime@<9.7.0": "^9.7.0"

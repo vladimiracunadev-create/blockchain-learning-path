@@ -94,6 +94,12 @@ Vuelve al caso inicial, elige el error más peligroso y describe una comprobaci�
 
 Para aprobar debes conectar el hecho observado con el concepto correcto, descartar al menos una interpretación alternativa y redactar una conclusión cuyo alcance no exceda la prueba.
 
+## Criptografía aplicada en esta clase
+
+Las firmas de validadores sostienen la responsabilidad en PoS y BFT: añade al modelo de amenazas el robo de la clave de firma y la doble firma.
+
+Profundiza en la [unidad 08 de criptografía aplicada](../../criptografia-aplicada/08-comunicaciones.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Fuente primaria: Satoshi Nakamoto, *Bitcoin: A Peer-to-Peer Electronic Cash System* — <https://bitcoin.org/bitcoin.pdf>

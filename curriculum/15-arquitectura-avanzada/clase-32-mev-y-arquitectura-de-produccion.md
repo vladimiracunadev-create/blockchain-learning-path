@@ -127,6 +127,12 @@ Vuelve al caso inicial, elige el error más peligroso y describe una comprobaci�
 
 Para aprobar debes conectar el hecho observado con el concepto correcto, descartar al menos una interpretación alternativa y redactar una conclusión cuyo alcance no exceda la prueba.
 
+## Criptografía aplicada en esta clase
+
+En una arquitectura de producción documenta versión de algoritmo, lista permitida y plan de migración; ML-KEM y ML-DSA no son compatibles automáticamente con la red. Practica CA13.
+
+Profundiza en la [unidad 07 de criptografía aplicada](../../criptografia-aplicada/07-poscuantica.md).
+
 ## Fuentes para comprobar y ampliar
 
 - ERC-4337, Account Abstraction Using Alt Mempool — <https://eips.ethereum.org/EIPS/eip-4337>

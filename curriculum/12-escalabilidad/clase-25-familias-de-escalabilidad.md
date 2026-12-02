@@ -69,6 +69,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Al elegir una familia de escalado, inventaría sus firmas y sistemas de prueba y pregunta cuáles caerían ante un ordenador cuántico.
+
+Profundiza en la [unidad 07 de criptografía aplicada](../../criptografia-aplicada/07-poscuantica.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Buterin, V., *An Incomplete Guide to Rollups* — <https://vitalik.eth.limo/general/2021/01/05/rollup.html>

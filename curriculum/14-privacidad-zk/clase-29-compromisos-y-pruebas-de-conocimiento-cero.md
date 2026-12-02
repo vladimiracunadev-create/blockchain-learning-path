@@ -108,6 +108,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Un compromiso oculta solo con sal suficiente; una prueba ZK demuestra un enunciado sin revelar el testigo. Practica CA11.
+
+Profundiza en la [unidad 06 de criptografía aplicada](../../criptografia-aplicada/06-privacidad.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Thaler, J., *Proofs, Arguments, and Zero-Knowledge* — <https://people.cs.georgetown.edu/jthaler/ProofsArgsAndZK.html>

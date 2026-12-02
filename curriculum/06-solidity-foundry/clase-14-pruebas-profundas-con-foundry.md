@@ -146,6 +146,12 @@ Vuelve al caso inicial, elige el error más peligroso y describe una comprobaci�
 
 Para aprobar debes conectar el hecho observado con el concepto correcto, descartar al menos una interpretación alternativa y redactar una conclusión cuyo alcance no exceda la prueba.
 
+## Criptografía aplicada en esta clase
+
+Convierte las propiedades criptográficas en pruebas negativas y de propiedad: otra cadena, plazo vencido, firma alterada y repetición.
+
+Profundiza en la [unidad 05 de criptografía aplicada](../../criptografia-aplicada/05-contratos-y-owasp.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Documentación de Solidity, secciones de tipos, contratos y patrones — <https://docs.soliditylang.org/>

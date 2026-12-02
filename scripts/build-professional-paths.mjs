@@ -232,6 +232,17 @@ Esta capa orienta el currículo común de 66 clases y 91 prácticas hacia funcio
 4. Conserva evidencias reproducibles y somételas a los métodos de evaluación descritos.
 5. Entrega el proyecto integrador y declara explícitamente riesgos y límites.
 
+## Complemento transversal de criptografía
+
+| Familia de trabajo | Prácticas recomendadas |
+|---|---|
+| Desarrollo de contratos y dApps | CA08–CA10, CA14 |
+| Arquitectura e infraestructura | CA05, CA11, CA13–CA16 |
+| Seguridad y auditoría | CA01–CA10, CA20 |
+| Custodia y operaciones | CA15–CA19 |
+
+No cambia las fichas ni los requisitos de cada ruta. Material: [criptografía aplicada](../criptografia-aplicada/README.md).
+
 ## Familias profesionales e índice de roles
 
 ${families.map((family) => `### ${family}\n\n${source.roles.filter((role) => role.family === family).map((role) => `- [${role.name}](roles/${role.slug}.md) — ${role.aliases.slice(0, 2).join(" / ")}.`).join("\n")}`).join("\n\n")}

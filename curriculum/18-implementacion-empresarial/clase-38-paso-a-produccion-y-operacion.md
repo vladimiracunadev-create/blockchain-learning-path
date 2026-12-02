@@ -95,6 +95,12 @@ Vuelve al caso inicial, elige el error más peligroso y describe una comprobaci�
 
 Para aprobar debes conectar el hecho observado con el concepto correcto, descartar al menos una interpretación alternativa y redactar una conclusión cuyo alcance no exceda la prueba.
 
+## Criptografía aplicada en esta clase
+
+Antes de producción: inventario criptográfico, ciclo de vida de claves, respuesta ante compromiso y plan de sustitución de algoritmos.
+
+Profundiza en la [unidad 07 de criptografía aplicada](../../criptografia-aplicada/07-poscuantica.md).
+
 ## Fuentes para comprobar y ampliar
 
 - OpenZeppelin — Contracts y Defender: <https://docs.openzeppelin.com/>

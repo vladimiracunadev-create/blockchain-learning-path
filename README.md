@@ -10,7 +10,7 @@
 [![Security](https://github.com/vladimiracunadev-create/blockchain-learning-path/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/blockchain-learning-path/actions/workflows/security.yml)
 [![Deploy Pages](https://github.com/vladimiracunadev-create/blockchain-learning-path/actions/workflows/deploy-pages.yml/badge.svg?branch=main)](https://github.com/vladimiracunadev-create/blockchain-learning-path/actions/workflows/deploy-pages.yml)
 
-[![Versión](https://img.shields.io/badge/versión-0.15.0-7c5cff?style=for-the-badge)](CHANGELOG.md)
+[![Versión](https://img.shields.io/badge/versión-0.16.0-7c5cff?style=for-the-badge)](CHANGELOG.md)
 [![Clases](https://img.shields.io/badge/clases-66-7c5cff?style=for-the-badge)](curriculum/README.md)
 [![Prácticas](https://img.shields.io/badge/prácticas-91-2e8b57?style=for-the-badge)](labs/CATALOG.md)
 [![Nivel](https://img.shields.io/badge/nivel-novato%20→%20profesional-e67e22?style=for-the-badge)](ROADMAP.md)
@@ -245,6 +245,12 @@ Después de las 66 clases, una ruta avanzada y autónoma sobre cómo se **proteg
 | Cuestionarios, rúbricas, banco de preguntas y glosario | [Evaluación](especializacion-seguridad-custodia/evaluacion/README.md) · [Glosario](especializacion-seguridad-custodia/glosario.md) |
 
 Conserva intactas las 66 clases y las 91 prácticas, y mantiene la autonomía del repositorio: no se fusiona con otros programas.
+
+## 🔐 Criptografía aplicada y confianza digital
+
+Integración transversal sobre las mismas 66 clases: [diez unidades](criptografia-aplicada/README.md), veinte prácticas ejecutables **CA01–CA20** (`pnpm lab:ca01` … `pnpm lab:ca20`) y el proyecto de [protección documental con blockchain](projects/proteccion-documental/README.md). Cubre hashes y HMAC, cifrado autenticado, HPKE, derivación de claves, firmas y repetición, seguridad de contratos con OWASP, privacidad, poscuántica, comunicaciones, claves y respaldos, custodia umbral y evidencia. Datos sintéticos, sin redes ni fondos reales.
+
+> Una cadena de bloques **no cifra** por sí sola sus datos, y los algoritmos poscuánticos **no** son sustitutos automáticos en Bitcoin o Ethereum.
 
 ## 👩‍🏫 Para instructores
 

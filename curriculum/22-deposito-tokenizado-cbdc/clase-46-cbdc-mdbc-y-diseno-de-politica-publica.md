@@ -121,6 +121,12 @@ Vuelve al caso inicial, elige el error más peligroso y describe una comprobaci�
 
 Para aprobar debes conectar el hecho observado con el concepto correcto, descartar al menos una interpretación alternativa y redactar una conclusión cuyo alcance no exceda la prueba.
 
+## Criptografía aplicada en esta clase
+
+En dinero digital público, la privacidad es una decisión de diseño: minimiza datos y distingue cifrado de anonimato.
+
+Profundiza en la [unidad 06 de criptografía aplicada](../../criptografia-aplicada/06-privacidad.md).
+
 ## Fuentes para comprobar y ampliar
 
 - BIS Innovation Hub — proyectos sobre MDBC, liquidación y tokenización: <https://www.bis.org/about/bisih/about.htm>

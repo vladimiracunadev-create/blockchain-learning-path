@@ -72,6 +72,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Fija bloque de corte, formato y huella de cada extracción para que otra persona la reproduzca.
+
+Profundiza en la [unidad 01 de criptografía aplicada](../../criptografia-aplicada/01-hashes-y-autenticacion.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Bitcoin Core — Documentación y referencia RPC — <https://bitcoincore.org/en/doc/>

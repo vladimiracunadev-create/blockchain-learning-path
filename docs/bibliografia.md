@@ -46,7 +46,7 @@ resiste.
 | Mercado tokenizado: dinero mayorista simulado, bono y DvP atómico | `forge test` en [`labs/22-cbdc-mercado-tokenizado/`](../labs/22-cbdc-mercado-tokenizado/README.md) |
 | Keccak-256, ECDSA con recuperación de clave, RLP, transacciones tipo 2 y 4, delegación EIP-7702, detector de delegaciones, explorador, flujos multicadena y monitor de custodia | `pnpm test` — `labs/especializacion-seguridad` ([especialización](../especializacion-seguridad-custodia/README.md)) |
 
-Son **508 pruebas automatizadas** (461 de Node y 47 de Foundry) que la CI ejecuta en
+Son **570 pruebas automatizadas** (512 de Node y 58 de Foundry) que la CI ejecuta en
 cada cambio. Una afirmación que se contradiga con el código hace fallar el build.
 Eso es más fuerte que una cita: no apela a la autoridad de un autor, se comprueba.
 
@@ -154,6 +154,10 @@ legalmente gratuita, se enlaza esa.
 - **IPFS · content addressing** — <https://docs.ipfs.tech/concepts/content-addressing/> — distingue direccionamiento por contenido de disponibilidad persistente de metadata y assets.
 - **OpenZeppelin Contracts · tokens** — <https://docs.openzeppelin.com/contracts/> — implementaciones mantenidas y extensiones de referencia; el contrato mínimo del laboratorio se limita deliberadamente a aprendizaje local.
 - **Registro de vulnerabilidades** — SWC Registry: <https://swcregistry.io/> · Solodit / informes de auditoría públicos.
+
+## Criptografía aplicada
+
+Las fuentes primarias de la ampliación (NIST, IETF, OWASP, BIP y EIP) se citan en cada [unidad](../criptografia-aplicada/README.md) y se enlazan con clase, práctica y prueba en la [trazabilidad](../criptografia-aplicada/TRAZABILIDAD.md). Estado verificado el 2026-12-02; destaca que [RFC 9846](https://www.rfc-editor.org/info/rfc9846) reemplazó a RFC 8446 y que [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) ya es final.
 
 ## Actualidad del ecosistema (hitos recientes)
 

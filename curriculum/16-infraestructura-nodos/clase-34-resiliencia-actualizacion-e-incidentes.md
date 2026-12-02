@@ -82,6 +82,12 @@ Vuelve al caso inicial, elige el error más peligroso y describe una comprobaci�
 
 Para aprobar debes conectar el hecho observado con el concepto correcto, descartar al menos una interpretación alternativa y redactar una conclusión cuyo alcance no exceda la prueba.
 
+## Criptografía aplicada en esta clase
+
+La resiliencia exige respaldos cifrados que se restauran de verdad, con la frase custodiada aparte. Practica CA15.
+
+Profundiza en la [unidad 09 de criptografía aplicada](../../criptografia-aplicada/09-claves-y-respaldos.md).
+
 ## Fuentes para comprobar y ampliar
 
 - ethereum.org — *Run a node* y *Nodes and clients*: <https://ethereum.org/developers/docs/nodes-and-clients/run-a-node/>

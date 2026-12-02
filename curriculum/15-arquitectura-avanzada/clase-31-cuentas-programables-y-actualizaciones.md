@@ -67,6 +67,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Las cuentas programables permiten cambiar la regla de verificación de firmas; eso aporta agilidad y también un punto de actualización que proteger. Practica CA13.
+
+Profundiza en la [unidad 07 de criptografía aplicada](../../criptografia-aplicada/07-poscuantica.md).
+
 ## Fuentes para comprobar y ampliar
 
 - ERC-4337, Account Abstraction Using Alt Mempool — <https://eips.ethereum.org/EIPS/eip-4337>
