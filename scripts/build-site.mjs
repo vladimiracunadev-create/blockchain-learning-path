@@ -140,6 +140,25 @@ const NAV = [
     ].map(([t, href]) => ({ t, href })),
   },
   {
+    t: "🔐 Criptografía aplicada", href: "criptografia-aplicada/README.html",
+    children: [
+      ["01 · Hashes y autenticación", "criptografia-aplicada/01-hashes-y-autenticacion.html"],
+      ["02 · Cifrado autenticado", "criptografia-aplicada/02-cifrado-autenticado.html"],
+      ["03 · Híbrido y derivación", "criptografia-aplicada/03-hibrido-y-derivacion.html"],
+      ["04 · Firmas y repetición", "criptografia-aplicada/04-firmas-y-repeticion.html"],
+      ["05 · Contratos y OWASP", "criptografia-aplicada/05-contratos-y-owasp.html"],
+      ["06 · Privacidad", "criptografia-aplicada/06-privacidad.html"],
+      ["07 · Poscuántica", "criptografia-aplicada/07-poscuantica.html"],
+      ["08 · Comunicaciones", "criptografia-aplicada/08-comunicaciones.html"],
+      ["09 · Claves y respaldos", "criptografia-aplicada/09-claves-y-respaldos.html"],
+      ["10 · Custodia y evidencia", "criptografia-aplicada/10-custodia-y-evidencia.html"],
+      ["Proyecto: protección documental", "projects/proteccion-documental/README.html"],
+      ["Trazabilidad", "criptografia-aplicada/TRAZABILIDAD.html"],
+      ["Evaluación", "criptografia-aplicada/evaluacion.html"],
+    ].map(([t, href]) => ({ t, href })),
+  },
+
+  {
     t: "⚖️ Regulación", href: "regulation/README.html",
     children: [
       ["Chile", "regulation/chile/README.html"],

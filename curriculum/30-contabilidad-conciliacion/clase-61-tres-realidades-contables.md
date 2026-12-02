@@ -63,6 +63,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+La integridad contable se apoya en registros encadenados y conciliados; una huella no corrige un asiento falso.
+
+Profundiza en la [unidad 10 de criptografía aplicada](../../criptografia-aplicada/10-custodia-y-evidencia.md).
+
 ## Fuentes para comprobar y ampliar
 
 - [COSO Internal Control Framework](https://www.coso.org/internal-control)

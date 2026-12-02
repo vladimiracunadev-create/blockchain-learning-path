@@ -1,6 +1,8 @@
 # Programa académico
 
 > Navegación: [Inicio](../README.md) · [Kit del instructor](README.md) · [Checklist de laboratorio](lab-checklist.md) · [Rúbrica](../docs/evaluacion.md) · [Bibliografía](../docs/bibliografia.md)
+>
+> Para intercalar CA01–CA20 sin alargar el programa: [guía del instructor de criptografía aplicada](../criptografia-aplicada/GUIA-DEL-INSTRUCTOR.md).
 
 ## Descripción del curso
 

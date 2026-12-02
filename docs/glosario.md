@@ -10,6 +10,8 @@ consulta [recursos-oficiales.md](recursos-oficiales.md). Los términos de seguri
 avanzada, custodia, EIP-7702 y rastreo de incidentes tienen su propio
 [glosario de la especialización](../especializacion-seguridad-custodia/glosario.md).
 
+> Términos de cifrado, claves y firmas: [glosario de criptografía aplicada](../criptografia-aplicada/glosario.md).
+
 ## Fundamentos y criptografía
 
 - **Cadena de bloques (blockchain)**: registro replicado y ordenado de transacciones cuya integridad se garantiza enlazando bloques con hashes.

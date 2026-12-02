@@ -76,6 +76,12 @@ Vuelve al caso inicial, elige el error más peligroso y describe una comprobaci�
 
 Para aprobar debes conectar el hecho observado con el concepto correcto, descartar al menos una interpretación alternativa y redactar una conclusión cuyo alcance no exceda la prueba.
 
+## Criptografía aplicada en esta clase
+
+Cada excepción conserva fuente, instante y sello; recortar el final de la bitácora debe detectarse. Practica CA20.
+
+Profundiza en la [unidad 10 de criptografía aplicada](../../criptografia-aplicada/10-custodia-y-evidencia.md).
+
 ## Fuentes para comprobar y ampliar
 
 - [COSO Internal Control Framework](https://www.coso.org/internal-control)

@@ -113,6 +113,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+En la integración, separa claves de firma, cifrado y envoltura y registra quién usa cada una. Practica CA18.
+
+Profundiza en la [unidad 09 de criptografía aplicada](../../criptografia-aplicada/09-claves-y-respaldos.md).
+
 ## Fuentes para comprobar y ampliar
 
 - OpenZeppelin — Contracts y Defender: <https://docs.openzeppelin.com/>

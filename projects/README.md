@@ -4,6 +4,8 @@
 
 Los proyectos de portafolio son piezas de trabajo **reproducibles y defendibles** que demuestran criterio de ingeniería, no solo código que compila. A diferencia de los [laboratorios](../labs/CATALOG.md) —cerrados y guiados—, un proyecto tiene alcance propio, decisiones documentadas y un README que permite a un tercero levantarlo y evaluarlo.
 
+> [Protección documental con blockchain](proteccion-documental/README.md): cifrado, compromisos, autorización, rotación y recuperación.
+
 ## Cómo se relacionan con el capstone
 
 Estos proyectos son el ensayo del [proyecto final](../capstone/README.md). Cada uno ejercita una parte de lo que el capstone exige de forma integral: contratos probados con Foundry, una interfaz utilizable, una estrategia de datos y una defensa técnica honesta. Puedes usar uno de ellos como base del capstone si lo amplías hasta cumplir sus [requisitos mínimos](../capstone/README.md#requisitos-mínimos).

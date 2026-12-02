@@ -81,6 +81,12 @@ Trabaja en entorno local, regtest, signet o testnet según corresponda. Conserva
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Frente a ataques eclipse o Sybil, el cifrado de transporte no basta: la identidad, la diversidad de pares y la verificación local son controles distintos. Practica CA14.
+
+Profundiza en la [unidad 08 de criptografía aplicada](../../criptografia-aplicada/08-comunicaciones.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Cachin, Guerraoui y Rodrigues, *Introduction to Reliable and Secure Distributed Programming* — <https://link.springer.com/book/10.1007/978-3-642-15260-3>

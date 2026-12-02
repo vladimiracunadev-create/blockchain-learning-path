@@ -5,6 +5,22 @@ y el versionado [SemVer](https://semver.org/lang/es/).
 
 ## [No publicado]
 
+## [0.16.0] · 2026-12-02
+
+### Añadido
+
+- [Criptografía aplicada, seguridad blockchain y confianza digital](criptografia-aplicada/README.md): diez unidades con explicación sencilla, definición formal, fórmulas, diagramas, ejercicios resueltos, límites y fuentes primarias.
+- Veinte prácticas **CA01–CA20** con vectores publicados y casos negativos, fuera de la numeración 01–91.
+- Proyecto integrador de [protección documental](projects/proteccion-documental/README.md) con contrato `DocumentRegistry` (EIP-712, nonce, plazo, `s` bajo) y pruebas Foundry.
+- Sección de criptografía aplicada en las clases 3 a 66, trazabilidad, glosario, evaluación, guía del instructor, amenazas residuales y auditoría 2026-12-02.
+- SBOM, atestaciones de artefactos y auditoría de dependencias en los workflows.
+
+### Seguridad
+
+- Versiones mínimas corregidas para dependencias transitivas: `pnpm audit` pasa de 48 avisos (2 críticos) a 4 moderados.
+- Gitleaks revisa además el historial completo y verifica la suma de su descarga.
+- El workflow de enlaces reintenta con más margen las respuestas 503 transitorias.
+
 ### Corregido
 
 - El generador de clases (`scripts/sync-class-plans.mjs`) **ya no deshace** el contenido redactado a mano de las clases 17, 18, 19, 20, 39, 57 y 58 (secciones de aplicación transversal, subsecciones de amenazas y verificación formal, y el reparto curado de la analítica on-chain). Esas clases se registran con su motivo en `curriculum/clases-curadas.json`, y `pnpm check` ejecuta ahora el generador en modo `--check` para detectar cualquier divergencia futura entre lo generado y lo que hay en disco.

@@ -99,6 +99,12 @@ Un grafo produce relaciones técnicas e indicadores. Atribuir una persona exige 
 
 Aplica la guía transversal [¿Y si cruzas la línea?](../../docs/y-si-cruzas-la-linea-blockchain.md) antes de proponer una intervención.
 
+## Criptografía aplicada en esta clase
+
+Firma y encadena la evidencia del análisis; una heurística sigue siendo hipótesis aunque esté sellada. Practica CA20.
+
+Profundiza en la [unidad 10 de criptografía aplicada](../../criptografia-aplicada/10-custodia-y-evidencia.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Bitcoin Core — Documentación y referencia RPC — <https://bitcoincore.org/en/doc/>

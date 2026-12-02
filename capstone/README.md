@@ -1,5 +1,7 @@
 # Proyecto final (capstone)
 
+> Caso complementario: [protección documental con blockchain](../projects/proteccion-documental/README.md). No sustituye al caso custodial.
+
 ## Objetivo y qué demuestra
 
 Construye un protocolo pequeño que resuelva un problema real y permita demostrar dominio integral del programa: diseño con criterio, contratos probados con rigor, una interfaz utilizable, datos accesibles y una defensa técnica honesta. El capstone no busca originalidad absoluta, sino evidencia de que sabes tomar decisiones, justificarlas y verificar que el sistema hace lo que afirmas.

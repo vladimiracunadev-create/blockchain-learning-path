@@ -76,6 +76,12 @@ Preservar y analizar no autoriza a acceder, explotar, suplantar, perseguir fondo
 
 Aplica la guía transversal [¿Y si cruzas la línea?](../../docs/y-si-cruzas-la-linea-blockchain.md) antes de proponer una intervención.
 
+## Criptografía aplicada en esta clase
+
+El expediente forense usa evidencia firmada y anclada, con cadena de custodia. Practica CA20.
+
+Profundiza en la [unidad 10 de criptografía aplicada](../../criptografia-aplicada/10-custodia-y-evidencia.md).
+
 ## Fuentes para comprobar y ampliar
 
 - [NIST SP 800-86, Integrating Forensic Techniques into Incident Response](https://csrc.nist.gov/pubs/sp/800/86/final)

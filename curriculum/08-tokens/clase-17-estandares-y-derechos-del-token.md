@@ -133,6 +133,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Un estándar de token fija interfaces, no seguridad: revisa permisos de emisión y firmas tipo permit con nonce y plazo.
+
+Profundiza en la [unidad 05 de criptografía aplicada](../../criptografia-aplicada/05-contratos-y-owasp.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Ethereum Foundation, *EIPs — Ethereum Improvement Proposals* — <https://eips.ethereum.org/>

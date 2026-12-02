@@ -6,6 +6,8 @@ Qué sabes hacer, en qué nivel, con qué clases se aprende y **con qué evidenc
 demuestra**. La última columna es la que convierte esto en una matriz útil: un nivel sin
 evidencia verificable es una opinión sobre uno mismo.
 
+> La competencia transversal de criptografía aplicada se evidencia con las prácticas CA01–CA20 y el [proyecto de protección documental](../projects/proteccion-documental/README.md); rúbrica en [evaluación](../criptografia-aplicada/evaluacion.md).
+
 ## Fuente canónica y relación con las rutas profesionales
 
 Esta matriz conserva cuatro niveles de dominio transversal para autoevaluar cada competencia. Las rutas profesionales añaden una vista de desempeño en cinco etapas —Fundamental, Aplicado, Autónomo, Avanzado y Profesional integrador— sin sustituirla. La relación canónica entre roles, clases, prácticas, evidencias y evaluaciones vive en [`learning-paths/roles.json`](../learning-paths/roles.json) y se publica en la [matriz profesional de trazabilidad](../learning-paths/TRACEABILITY.md).

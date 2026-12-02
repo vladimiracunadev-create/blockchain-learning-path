@@ -77,6 +77,12 @@ Vuelve al caso inicial, elige el error más peligroso y describe una comprobaci�
 
 Para aprobar debes conectar el hecho observado con el concepto correcto, descartar al menos una interpretación alternativa y redactar una conclusión cuyo alcance no exceda la prueba.
 
+## Criptografía aplicada en esta clase
+
+Sigue una clave desde su generación con un CSPRNG hasta su destrucción: derivación con Argon2id o HKDF, separación entre firma y cifrado, y entrega híbrida con HPKE. Practica CA05–CA08.
+
+Profundiza en la [unidad 03 de criptografía aplicada](../../criptografia-aplicada/03-hibrido-y-derivacion.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Jean-Philippe Aumasson, *Serious Cryptography*, 2.ª ed. — <https://nostarch.com/serious-cryptography-2nd-edition>

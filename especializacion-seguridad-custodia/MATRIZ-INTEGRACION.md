@@ -52,6 +52,15 @@ Los identificadores de evaluación (`Q1`–`Q9`, `R-LE1`–`R-LE8`, `R-CASO`, `R
 | [31 · Proof of Reserves y solvencia (63–64)](../curriculum/31-proof-reserves-solvencia/README.md) | Ampliación directa | Distorsiones de la foto, cobertura por activo, por qué la prueba no detecta un incidente de claves | [8](bloques/08-pruebas-de-reservas-y-sus-limites.md) | Prácticas 88–89 | `Q8` |
 | [32 · Forensics y gobernanza (65–66)](../curriculum/32-forensics-auditoria-gobernanza/README.md) | Ampliación directa | Cuatro niveles de certeza aplicados a un incidente real; informe sin atribución | [5](bloques/05-trazabilidad-multicadena.md), [9](bloques/09-caso-binance-2026-10-29.md) | [LE5](laboratorios/LE5-detector-delegaciones.md), [LE7](laboratorios/LE7-flujos-multidireccion.md) | `Q5`, `Q9`, `R-CASO` |
 
+## Relación con criptografía aplicada
+
+| Bloque de la especialización | Prácticas que lo complementan |
+|---|---|
+| 1 · Criptografía y firmas | [CA08 y CA09](../criptografia-aplicada/04-firmas-y-repeticion.md) |
+| 3 · Custodia y políticas de firma | [CA16–CA19](../criptografia-aplicada/10-custodia-y-evidencia.md) |
+| 7 · Transacciones, eventos y logs | [CA20](../criptografia-aplicada/10-custodia-y-evidencia.md) |
+| 8 · Pruebas de reservas | [CA01 y CA20](../criptografia-aplicada/01-hashes-y-autenticacion.md) |
+
 **Recuento:** 13 unidades con ampliación directa, 13 de complemento y 7 de contexto. Las 33 aparecen una sola vez.
 
 ## Cobertura inversa: de los temas exigidos a su ubicación

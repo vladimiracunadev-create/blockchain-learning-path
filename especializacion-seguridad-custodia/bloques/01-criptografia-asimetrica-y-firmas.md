@@ -136,6 +136,8 @@ La última fila es la que domina en custodia: si el atacante tiene la clave, o p
 - [BIP-32](https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki), [BIP-39](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki), [BIP-340](https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki)
 - [NIST SP 800-57 · Gestión de claves](https://csrc.nist.gov/pubs/sp/800/57/pt1/r5/final)
 
+> 🔐 Práctica complementaria: [firmas, EIP-712 y repetición (CA08–CA09)](../../criptografia-aplicada/04-firmas-y-repeticion.md).
+
 ## ✅ Criterio de dominio
 
 Puedes explicar, con una firma real delante, qué se ha demostrado y qué no; detectar un nonce repetido; y diseñar un mensaje firmado que no pueda reutilizarse en otra cadena, otro contrato o dos veces.

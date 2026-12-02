@@ -110,6 +110,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Distingue hash, HMAC, cifrado autenticado y firma sobre el mismo lote: solo el compromiso con una referencia fiable permite detectar el cambio, y solo el cifrado oculta el contenido. Practica CA01–CA03.
+
+Profundiza en la [unidad 01 de criptografía aplicada](../../criptografia-aplicada/01-hashes-y-autenticacion.md).
+
 ## Fuentes para comprobar y ampliar
 
 - Jean-Philippe Aumasson, *Serious Cryptography*, 2.ª ed. — <https://nostarch.com/serious-cryptography-2nd-edition>

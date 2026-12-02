@@ -113,6 +113,12 @@ Trabaja en entorno local, regtest, signet o testnet según corresponda. Conserva
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+La captura de gobernanza puede ser criptográficamente válida: añade límites, timelock y poderes de emergencia acotados.
+
+Profundiza en la [unidad 05 de criptografía aplicada](../../criptografia-aplicada/05-contratos-y-owasp.md).
+
 ## Fuentes para comprobar y ampliar
 
 - OpenZeppelin, *Governance* — <https://docs.openzeppelin.com/contracts/governance>

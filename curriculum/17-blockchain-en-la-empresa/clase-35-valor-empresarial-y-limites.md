@@ -96,6 +96,12 @@ Para aprobar debes conectar el hecho observado con el concepto correcto, descart
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Decide qué dato nunca debe ir a la cadena y cómo se borra la clave del almacén externo. Practica CA11.
+
+Profundiza en la [unidad 06 de criptografía aplicada](../../criptografia-aplicada/06-privacidad.md).
+
 ## Fuentes para comprobar y ampliar
 
 - BIS — informes sobre tokenización y dinero digital: <https://www.bis.org/>

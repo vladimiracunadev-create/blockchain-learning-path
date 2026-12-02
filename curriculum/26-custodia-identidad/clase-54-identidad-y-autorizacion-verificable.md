@@ -121,6 +121,12 @@ Trabaja en entorno local, regtest, signet o testnet según corresponda. Conserva
 
 Vuelve al caso inicial, elige el error más peligroso y describe una comprobación concreta que lo detectaría.
 
+## Criptografía aplicada en esta clase
+
+Firmar prueba control de una clave; identidad y autorización requieren credenciales, roles y revocación. Practica CA05 y CA19.
+
+Profundiza en la [unidad 03 de criptografía aplicada](../../criptografia-aplicada/03-hibrido-y-derivacion.md).
+
 ## Fuentes para comprobar y ampliar
 
 - BIP-32 (derivación jerárquica), BIP-39 (mnemónicas) y BIP-44 (rutas): <https://github.com/bitcoin/bips>
