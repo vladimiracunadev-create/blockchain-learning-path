@@ -1,6 +1,8 @@
 packages:
   - "apps/*"
   - "packages/*"
+  - "labs/criptografia-aplicada"
+  - "projects/proteccion-documental"
 
 onlyBuiltDependencies:
   - esbuild

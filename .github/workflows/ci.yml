@@ -58,6 +58,7 @@ jobs:
           - labs/22-cbdc-mercado-tokenizado
           - labs/23-andes-quest-assets
           - projects/community-funding
+          - projects/proteccion-documental
     defaults:
       run:
         working-directory: ${{ matrix.project }}
@@ -88,6 +89,7 @@ jobs:
           - labs/22-cbdc-mercado-tokenizado
           - labs/23-andes-quest-assets
           - projects/community-funding
+          - projects/proteccion-documental
     steps:
       - uses: actions/checkout@v7
       - uses: foundry-rs/foundry-toolchain@v1
