@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { connect } from "node:net";
 import { mkdtempSync, mkdirSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { basename, join } from "node:path";
 import { crearServidorDeContenido, escuchar } from "./servidor.mjs";
 
 // Un bundle mínimo de mentira: las pruebas no dependen de haber construido el
@@ -80,6 +80,26 @@ test("no sirve nada fuera del bundle", async () => {
     for (const ataque of ["/../../etc/passwd", "/..%2f..%2fpackage.json", "/curriculum/../../../secreto.txt"]) {
       assert.equal(await peticionCruda(url, ataque), 403, `debería bloquear ${ataque}`);
     }
+  });
+});
+
+test("un directorio sirve su índice y sin índice responde 404", async () => {
+  mkdirSync(join(raiz, "seccion"), { recursive: true });
+  writeFileSync(join(raiz, "seccion", "index.html"), "<h1>Sección</h1>");
+  await conServidor(async (url) => {
+    const conIndice = await fetch(`${url}/seccion/`);
+    assert.equal(conIndice.status, 200);
+    assert.match(conIndice.headers.get("content-type"), /text\/html/);
+    assert.match(await conIndice.text(), /Sección/);
+    assert.equal((await fetch(`${url}/curriculum/`)).status, 404);
+  });
+});
+
+test("bloquea una carpeta hermana con el mismo prefijo y el byte nulo", async () => {
+  await conServidor(async (url) => {
+    const hermana = `/..%2f${basename(raiz)}-secreto%2fclave.txt`;
+    assert.equal(await peticionCruda(url, hermana), 403);
+    assert.equal(await peticionCruda(url, "/index.html%00.png"), 404);
   });
 });
 

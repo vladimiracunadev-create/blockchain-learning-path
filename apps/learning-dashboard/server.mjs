@@ -1,6 +1,6 @@
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
-import { extname, join, resolve, sep } from "node:path";
+import { extname, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ejecutadoDirectamente } from "../../labs/run-directo.mjs";
 
@@ -32,8 +32,9 @@ export function createDashboardServer() {
   return createServer(async (request, response) => {
     const camino = rutaSolicitada(request.url ?? "/");
     const relativo = camino === "/" ? "index.html" : camino.slice(1);
-    const file = resolve(join(root, relativo));
-    if (file !== resolve(root) && !file.startsWith(resolve(root) + sep)) {
+    const raiz = resolve(root);
+    const file = resolve(raiz, "." + sep + relativo);
+    if (!file.startsWith(raiz + sep)) {
       response.writeHead(403).end("Forbidden");
       return;
     }

@@ -5,6 +5,11 @@ y el versionado [SemVer](https://semver.org/lang/es/).
 
 ## [No publicado]
 
+### Corregido
+
+- Servidores locales del panel y de la app de escritorio: guard de rutas más estricto y lectura sin comprobación previa, para atender cuatro alertas de CodeQL.
+- `dompurify` (dependencia de `mermaid`) fijado en 3.5.0 o superior por el aviso GHSA-hrxw-jjj6-2g2j.
+
 ## [0.16.0] · 2026-12-02
 
 ### Añadido

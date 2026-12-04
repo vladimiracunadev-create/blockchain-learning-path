@@ -7,7 +7,7 @@
 // normal sin abrir nada al exterior.
 
 import { createServer } from "node:http";
-import { readFile, stat } from "node:fs/promises";
+import { readFile } from "node:fs/promises";
 import { extname, join, resolve, sep } from "node:path";
 
 const TIPOS = {
@@ -33,19 +33,28 @@ export function crearServidorDeContenido(raizContenido) {
       camino = decodeURIComponent(camino);
     } catch { /* ruta mal codificada: se usa tal cual y acabará en 404 */ }
 
-    let archivo = resolve(join(raiz, camino === "/" ? "index.html" : camino.slice(1)));
+    // "." + sep obliga a que `resolve` trate lo pedido como relativo a la raíz.
+    let archivo = resolve(raiz, "." + sep + (camino === "/" ? "index.html" : camino));
 
     // Aunque el servidor solo escucha en loopback, el guard se mantiene: el
     // contenido HTML podría pedir cualquier ruta y no queremos que la app sirva
     // el disco entero.
-    if (archivo !== raiz && !archivo.startsWith(raiz + sep)) {
+    if (!archivo.startsWith(raiz + sep)) {
       respuesta.writeHead(403).end("Forbidden");
       return;
     }
 
     try {
-      if ((await stat(archivo)).isDirectory()) archivo = join(archivo, "index.html");
-      const contenido = await readFile(archivo);
+      // Se lee sin consultar antes qué es: entre un `stat` y la lectura el
+      // archivo podría cambiar. Si resulta ser un directorio, se sirve su índice.
+      let contenido;
+      try {
+        contenido = await readFile(archivo);
+      } catch (error) {
+        if (error.code !== "EISDIR") throw error;
+        archivo = join(archivo, "index.html");
+        contenido = await readFile(archivo);
+      }
       respuesta.writeHead(200, {
         "Content-Type": TIPOS[extname(archivo)] ?? "application/octet-stream",
         "Cache-Control": "no-cache"
