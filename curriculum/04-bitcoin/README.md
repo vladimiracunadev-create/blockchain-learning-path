@@ -228,6 +228,17 @@ La clase 1 presentó los antecedentes cypherpunk. Aquí interesa qué hizo la co
 | 2014 | Colapso de Mt. Gox | Quiebra de un intercambio custodial | Refuerza la consigna de autocustodia |
 | 2015–2017 | Disputa por el tamaño de bloque | BIP, versiones de software y bloques minados | Dos ideas de lo que Bitcoin debía ser |
 
+```mermaid
+timeline
+  title De red nueva a comunidades enfrentadas
+  2009 : Bloque génesis
+  2010 : Pizza Day
+  2013 : HODL
+  2014 : Colapso de Mt. Gox
+  2015 : Empieza la disputa del bloque
+  2017 : SegWit : Bitcoin Cash : Se suspende SegWit2x
+```
+
 **La disputa del tamaño de bloque** es el mejor caso para ver cultura dentro de la tecnología. El límite de aproximadamente 1 MB restringía cuántas transacciones cabían.
 
 | Postura | Argumento principal | Riesgo que priorizaba |

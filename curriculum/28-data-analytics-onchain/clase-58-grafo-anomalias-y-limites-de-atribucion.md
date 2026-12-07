@@ -76,6 +76,12 @@ El lenguaje de la comunidad se cuela en los paneles: «las ballenas acumulan», 
 | Airdrop hunter | Direcciones con patrón coordinado de calificación | Usuarios legítimos con conducta parecida |
 | Shiller coordinado | Publicaciones y compras cercanas en el tiempo | Correlación sin pago ni acuerdo demostrado |
 
+```mermaid
+flowchart LR
+  E["Etiqueta: ballena"] --> D["Definición: umbral declarado"] --> A["Agrupar direcciones por heurística"] --> M["Medir"] --> L["Conclusión con incertidumbre"]
+  X["Custodios y direcciones múltiples"] -.sesgan.-> A
+```
+
 Dos resultados muestran el valor y el límite de medirlo. Makarov y Schoar (NBER, 2021) combinaron datos de la cadena con información de intermediarios y encontraron una propiedad de bitcoin muy concentrada: del orden de las 10.000 mayores entidades reunían cerca de una cuarta parte del suministro en circulación a fines de 2020. El Boletín 69 del BIS (Cornelli y coautores, 2023) estimó que, en los episodios de Terra/Luna y FTX, los grandes tenedores tendieron a vender mientras los pequeños compraban, y que la mayoría de usuarios de aplicaciones en casi todas las economías habría perdido en bitcoin. Ambos trabajos dependen de heurísticas de agrupación y de datos aproximados: describen patrones, no identifican intenciones.
 
 > 🧪 **Ejercicio.** Calcula la concentración de un conjunto sintético de direcciones antes y después de agrupar las de un custodio. Explica cuánto cambia la conclusión y qué evidencia externa justificaría la agrupación.
