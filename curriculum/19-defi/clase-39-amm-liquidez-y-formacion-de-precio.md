@@ -116,6 +116,14 @@ En 2020 el reparto de tokens de gobierno a quien aportaba liquidez o pedía pres
 | «Es descentralizado» | Claves de actualización, oráculo e interfaz |
 | «La comunidad no venderá» | Concentración, desbloqueos y flujos observables |
 
+```mermaid
+flowchart TD
+  A["Rendimiento anunciado"] --> B{"¿Quién lo paga?"}
+  B -->|"comisiones de usuarios"| C["Depende de actividad real"]
+  B -->|"emisión del token"| D["Subsidio que diluye"]
+  D --> E["Si termina o cae el precio, la liquidez se va"]
+```
+
 La cultura importa técnicamente porque cambia la carga sobre el diseño: capital que entra por incentivos puede salir cuando terminan, y la liquidez que parecía estable desaparece justo cuando el precio se mueve. Un informe serio separa rendimiento por actividad de rendimiento por subsidio y declara qué ocurre si la emisión se detiene.
 
 > 🧪 **Ejercicio.** Con las cifras del caso de esta clase, calcula cuánto del rendimiento anunciado sobrevive si el token de incentivo cae un 80 % y la mitad de la liquidez se retira. Redacta la conclusión sin usar jerga del ambiente.

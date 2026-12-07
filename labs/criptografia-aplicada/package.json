@@ -1,6 +1,6 @@
 {
   "name": "@blockchain-course/lab-criptografia-aplicada",
-  "version": "0.17.0",
+  "version": "0.17.1",
   "private": true,
   "type": "module",
   "description": "Prácticas CA01-CA20 de criptografía aplicada. Datos sintéticos, sin red.",

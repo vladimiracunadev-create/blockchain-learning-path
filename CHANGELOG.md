@@ -5,6 +5,16 @@ y el versionado [SemVer](https://semver.org/lang/es/).
 
 ## [No publicado]
 
+## [0.17.1] · 2026-12-07
+
+### Añadido
+
+- Diez gráficos de apoyo en el contenido de historia, cultura y comunidades (clases 1, 2, 10, 18, 24, 39 y 58).
+
+### Corregido
+
+- La web y las apps entregan los diagramas ya dibujados como SVG desde el build, sin depender de JavaScript; un diagrama inválido ahora hace fallar la generación.
+
 ## [0.17.0] · 2026-12-07
 
 ### Añadido

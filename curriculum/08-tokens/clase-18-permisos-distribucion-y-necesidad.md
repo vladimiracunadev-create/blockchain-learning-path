@@ -72,6 +72,12 @@ La forma de repartir un token crea la comunidad que luego lo gobierna.
 | Puntos y *airdrop* anunciado | Quien maximiza la métrica | Actividad artificial | Sybil y volumen inflado |
 | Lanzamiento de memecoin | Quien llega primero, a menudo bots | Atención y velocidad | Salida de los iniciales contra los tardíos |
 
+```mermaid
+flowchart LR
+  M["Mecanismo de reparto"] --> R["Quién recibe"] --> I["Conducta incentivada"] --> C["Comunidad resultante"] --> G["Quién gobierna"]
+  G -->|"puede cambiar el reparto"| M
+```
+
 En septiembre de 2020 Uniswap distribuyó UNI de forma retroactiva, con 400 unidades por dirección que hubiera usado el protocolo antes de la fecha de corte. El caso popularizó la expectativa de que usar un protocolo podría premiarse, y con ella la figura del **airdrop hunter**: quien interactúa para calificar. Cuando una sola persona opera cientos de direcciones fingiendo ser muchas usuarias hay un **ataque Sybil**. Las defensas (antigüedad, actividad variada, vínculos entre direcciones, atestaciones) tienen falsos positivos que excluyen a usuarios legítimos y plantean costes de privacidad.
 
 **Percepción de utilidad y valor.** Un tenedor puede valorar un token por su función, por pertenecer al grupo, por la expectativa de reventa o por una mezcla. Solo la primera se prueba con el contrafactual de esta clase. En una colección NFT, el contrato acredita qué dirección controla un identificador; no acredita derechos de autor, permanencia de la imagen ni demanda futura.

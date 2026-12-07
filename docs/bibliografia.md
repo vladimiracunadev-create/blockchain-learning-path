@@ -175,7 +175,7 @@ Los manifiestos prueban intenciones; las etnografías y los ensayos ofrecen inte
 - Cornelli et al., *Crypto shocks and retail losses*, BIS Bulletin 69 — <https://www.bis.org/publ/bisbull69.htm>
 - Makarov y Schoar, *Blockchain Analysis of the Bitcoin Market*, NBER w29396 — <https://www.nber.org/papers/w29396>
 - Feichtinger et al., *The Hidden Shortcomings of (D)AOs* — <https://arxiv.org/abs/2302.12125>
-- Barbereau et al., *Decentralised Finance's timocratic governance* — <https://orbilu.uni.lu/bitstream/10993/54911/1/DeFi%20paper.pdf>
+- Barbereau et al., *Decentralised Finance's timocratic governance*, Technology in Society (2023) — <https://doi.org/10.1016/j.techsoc.2023.102251>
 - Ethereum Foundation, *Hard Fork Completed* (2016) — <https://blog.ethereum.org/2016/07/20/hard-fork-completed>
 - BIP 141, *Segregated Witness* — <https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki>
 - BIP 148, activación obligatoria de SegWit por los usuarios — <https://github.com/bitcoin/bips/blob/master/bip-0148.mediawiki>

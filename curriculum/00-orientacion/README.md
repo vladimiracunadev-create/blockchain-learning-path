@@ -178,6 +178,19 @@ No son sinónimos. Hughes define la privacidad como el poder de revelarse select
 | 2004 | Hal Finney, RPOW | Pruebas de trabajo reutilizables | Dependía de un servidor confiable |
 | 2008 | Satoshi Nakamoto, Bitcoin | Ordenar transacciones sin emisor ni servidor central | Escala, privacidad y gobierno |
 
+```mermaid
+timeline
+  title Genealogía de ideas antes de Bitcoin
+  1983 : Chaum, firmas ciegas
+  1991 : Haber y Stornetta, sellado de tiempo
+  1992 : Lista cypherpunk
+  1993 : Manifiesto de Hughes
+  1997 : Hashcash
+  1998 : b-money y bit gold
+  2004 : RPOW
+  2008 : Whitepaper de Bitcoin
+```
+
 El propio whitepaper cita b-money, Hashcash, los trabajos de Haber y Stornetta y los árboles de Merkle. Satoshi lo difundió el 31 de octubre de 2008 en una lista de criptografía, heredera de ese mismo ambiente. Afirmar «Bitcoin nació del movimiento cypherpunk» es razonable como genealogía de ideas y personas; no autoriza a atribuir a Satoshi todas las opiniones de ese movimiento, porque el whitepaper es un texto técnico sobre pagos sin intermediario financiero y su doble gasto, no un manifiesto.
 
 **Cómo leer estas fuentes.** Un manifiesto es evidencia de lo que su autor quería, no de que ocurriera. David Golumbia, en *The Politics of Bitcoin* (2016), sostiene que buena parte del discurso sobre Bitcoin reproduce teorías monetarias de la derecha radical estadounidense: es una interpretación académica influyente y discutida, no un resultado empírico sobre cada usuario. Y una encuesta representativa en Estados Unidos (Auer y Tercero-Lucas, BIS Working Paper 951, 2021) no halló que quienes invertían en criptomonedas desconfiaran del efectivo o de la banca más que el resto. La conclusión útil es doble: la desconfianza está en el origen intelectual del sistema, pero no puede suponerse como motivo de quien hoy lo compra.
@@ -228,6 +241,20 @@ Para decidir y comunicar necesitas saber quién habla. El error habitual es pone
 | **Subcultura o identidad** | Con quién se identifica y cómo habla | bitcoiners, comunidad Ethereum, comunidades NFT | Lenguaje, rituales, símbolos, pertenencia declarada |
 | **Etiqueta coloquial** | Cómo lo llaman, a menudo para burlarse o elogiar | crypto bro, degen, nocoiner, shiller, bagholder | Solo el uso del lenguaje; no diagnostica a nadie |
 
+```mermaid
+flowchart TD
+  P["Una misma persona"] --> T["Rol técnico: qué hace en el sistema"]
+  P --> E["Función económica: qué posición tiene"]
+  P --> M["Ideología: qué quiere que ocurra"]
+  P --> S["Subcultura: con quién se identifica"]
+  P --> C["Etiqueta coloquial: cómo la llaman"]
+  T --> V["Evidencia verificable"]
+  E --> V
+  M --> D["Textos y argumentos"]
+  S --> D
+  C --> J["Solo describe el lenguaje"]
+```
+
 El mapa de las etiquetas que escucharás:
 
 | Término | Significado habitual | Tipo | Precaución |
@@ -268,6 +295,16 @@ Una jerga compartida hace tres cosas: abrevia, señala pertenencia y desalienta 
 | **To the moon** | Expectativa de subida extrema | Celebrar en grupo | ¿Sobre qué mecanismo descansa la expectativa? |
 | **gm, ser, fren** | Saludos y registro afectuoso propios del ambiente | Rito de pertenencia | Ninguna por sí misma: no todo es manipulación |
 
+```mermaid
+flowchart LR
+  A["Relato de riqueza o libertad"] --> B["Atención y FOMO"]
+  B --> C["Compra"]
+  C --> D["Identidad de grupo: HODL, WAGMI"]
+  D --> E["La crítica se descarta como FUD"]
+  E --> F["Cuesta más salir"]
+  D --> A
+```
+
 **Memes y memecoins.** Un meme es una unidad cultural que se copia y transforma; una memecoin usa uno como punto de coordinación. Dogecoin nació en 2013 como parodia y desarrolló comunidad, donaciones y uso propios. El meme explica la atención; no crea derechos, ingresos ni liquidez (clase 18 y clase 39).
 
 **Identidad social y tribalismo.** La teoría de la identidad social (Tajfel y Turner) propone que las personas derivan parte de su autoestima de los grupos a los que pertenecen y tienden a favorecer al propio. Aplicada aquí es una **hipótesis explicativa** razonable de por qué una crítica técnica se vive como agresión. Alan Jagolinzer, comentando la investigación sobre influencers en *Review of Accounting Studies* (2024), argumenta que para algunos inversores participar satisface necesidades de identidad además de las financieras, y pide investigar si esas cohortes influyen en precios y en la confianza en los reguladores: es una discusión teórica que propone preguntas, no una prueba de causalidad.
@@ -279,6 +316,13 @@ Una jerga compartida hace tres cosas: abrevia, señala pertenencia y desalienta 
 > 🧪 **Ejercicio.** Elige una publicación promocional ficticia o anonimizada. Subraya en tres colores las afirmaciones **verificables**, las **expectativas** y las **señales de pertenencia o urgencia**. Reescríbela para un comité no técnico conservando solo lo que puedas respaldar, y declara quién se beneficia si la audiencia actúa. No investigues ni etiquetes a personas reales.
 
 #### Cómo clasificar lo que lees sobre cultura blockchain
+
+```mermaid
+flowchart BT
+  O["Opinión o promoción"] --> H["Hipótesis"]
+  H --> I["Interpretación sociológica"]
+  I --> R["Resultado empírico con muestra y periodo"]
+```
 
 | Nivel de evidencia | Ejemplo de esta clase | Qué puedes concluir |
 |---|---|---|

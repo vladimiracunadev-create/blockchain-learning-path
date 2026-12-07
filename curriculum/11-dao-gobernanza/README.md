@@ -196,6 +196,13 @@ Un contrato *Governor* describe cómo se cuentan votos. No describe quién se si
 | **Steem y Hive (2020)** | Tras la compra de la empresa Steemit, se usaron tokens, incluidos depósitos en intercambios, para elegir validadores | Voto ponderado por stake | Parte de la comunidad bifurcó y creó Hive, excluyendo del reparto a ciertas cuentas |
 | **Beanstalk (2022)** | Voto comprado con un préstamo relámpago vació la tesorería | Poder de voto sin demora | La legalidad formal del voto no lo hizo legítimo |
 
+```mermaid
+flowchart TD
+  X["Drenaje de The DAO, 2016"] --> Q{"¿Intervenir el estado?"}
+  Q -->|"sí: hard fork"| ETH["Ethereum, fondos recuperables"]
+  Q -->|"no: el código es la ley"| ETC["Ethereum Classic"]
+```
+
 En The DAO hubo señales de apoyo con una participación pequeña del suministro. La lección no es qué bando tenía razón, sino que **una red que se declara inmutable puede cambiar si suficientes participantes ejecutan otro software**, y que quien disiente puede quedarse en la otra rama con menos recursos.
 
 **Formación de comunidades DAO.** Una DAO suele reunir perfiles con intereses distintos:
@@ -207,6 +214,15 @@ En The DAO hubo señales de apoyo con una participación pequeña del suministro
 | Grandes tenedores e inversores | Retorno y control de riesgo | Deciden umbrales y quórum |
 | Usuarios | Un servicio estable | Se van o se quedan; a menudo no votan |
 | Especuladores | Precio | Compran y venden poder de voto |
+
+```mermaid
+flowchart LR
+  U["Usuarios y especuladores"] -->|"delegan o venden votos"| D["Delegados y grandes tenedores"]
+  K["Contribuyentes"] -->|"redactan"| P["Propuesta"]
+  D -->|"votan"| P
+  P --> T["Timelock"] --> E["Ejecución"]
+  G["Claves de emergencia e interfaz"] -.fuera del voto.-> E
+```
 
 **Qué muestran los datos.** Feichtinger y coautores (2023) estudiaron la gobernanza on-chain de 21 DAO y encontraron derechos de voto muy concentrados y un coste monetario relevante de gobernar on-chain. Barbereau y coautores (2023), sobre protocolos DeFi, describen baja participación y sostienen que el voto proporcional a tokens transables tiende al gobierno de una minoría. Son resultados sobre muestras y periodos concretos: repite la medición antes de aplicarlos a otra organización.
 
@@ -264,7 +280,7 @@ Diseña e implementa una DAO en la que una propuesta crítica requiera votación
 - Fuente primaria: OpenZeppelin Governor y Compound Governor Bravo (documentación enlazada arriba) — <https://docs.openzeppelin.com/contracts/governance>
 - Ethereum Foundation, *Hard Fork Completed* (2016) — <https://blog.ethereum.org/2016/07/20/hard-fork-completed>
 - Feichtinger et al., *The Hidden Shortcomings of (D)AOs* — <https://arxiv.org/abs/2302.12125>
-- Barbereau et al., *Decentralised Finance's timocratic governance* — <https://orbilu.uni.lu/bitstream/10993/54911/1/DeFi%20paper.pdf>
+- Barbereau et al., *Decentralised Finance's timocratic governance*, Technology in Society (2023) — <https://doi.org/10.1016/j.techsoc.2023.102251>
 
 ## ✅ Criterio de dominio
 

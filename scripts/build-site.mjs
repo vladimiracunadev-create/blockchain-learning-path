@@ -7,10 +7,11 @@
 //
 // Uso: node scripts/build-site.mjs   (requiere el paquete `marked`).
 
-import { readFileSync, readdirSync, writeFileSync, mkdirSync, statSync, existsSync, copyFileSync, cpSync } from "node:fs";
+import { readFileSync, readdirSync, writeFileSync, mkdirSync, statSync, existsSync, copyFileSync } from "node:fs";
 import { join, dirname, relative, posix } from "node:path";
 import { fileURLToPath } from "node:url";
 import { marked } from "marked";
+import { renderMermaid } from "./prerender-mermaid.mjs";
 import { classFileName } from "./curriculum-lib.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -296,7 +297,8 @@ main tr:nth-child(even) td{background:var(--bg2)}
 main code{background:var(--code);padding:.12rem .4rem;border-radius:5px;font-size:.88em;font-family:ui-monospace,'Cascadia Code',Consolas,monospace}
 main pre{background:var(--code);border:1px solid var(--borde);border-radius:10px;padding:1rem;overflow-x:auto}
 main pre code{background:none;padding:0}
-main pre.mermaid{background:var(--card);text-align:center;line-height:1.2}
+main pre.mermaid{background:#fff;color:#1f2328;text-align:center;line-height:1.2;white-space:normal}
+main pre.mermaid svg{max-width:100%;height:auto}
 main blockquote{margin:1rem 0;padding:.4rem 1rem;border-left:4px solid var(--acento);background:var(--bg2);border-radius:0 8px 8px 0;color:var(--muted)}
 main img{max-width:100%}
 main a{word-break:break-word}
@@ -349,17 +351,7 @@ nav.side a .done{color:#2e8b57;font-weight:700}
   main{padding:1.2rem 1rem 3rem}
 }
 </style>
-<script type="module">
-import mermaid from "${BASE}assets/mermaid/mermaid.esm.min.mjs";
-const dark = (document.documentElement.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light"))==="dark";
-window.__mermaidDone=false;
-mermaid.initialize({startOnLoad:false,theme:dark?"dark":"default",securityLevel:"loose"});
-try {
-  await mermaid.run({querySelector:"pre.mermaid"});
-} finally {
-  window.__mermaidDone=true;
-}
-</script>
+<script>window.__mermaidDone=true;</script>
 </head>
 <body>
 <header class="top">
@@ -558,23 +550,31 @@ documentado en estas clases: si fallas, la explicación te dice qué releer.</p>
 // --- Render -------------------------------------------------------------------
 marked.setOptions({ gfm: true, breaks: false });
 const searchIndex = [];
+// Primera pasada: reunir todos los diagramas y dibujarlos una sola vez como SVG.
+const MERMAID = /<pre><code class="language-mermaid">([\s\S]*?)<\/code><\/pre>/g;
+const unescapeHtml = (t) => t.replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+  .replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+const diagramas = mdFiles.flatMap((rel) =>
+  [...marked.parse(readFileSync(join(ROOT, rel), "utf8")).matchAll(MERMAID)].map((m) => unescapeHtml(m[1])));
+const svgs = await renderMermaid(ROOT, diagramas);
 let count = 0;
+// El contenedor conserva la clase "mermaid": la usan las verificaciones de las apps.
+function dibujar(html) {
+  return html.replace(MERMAID, (m, code) => `<pre class="mermaid">${svgs.get(unescapeHtml(code))}</pre>`);
+}
 for (const rel of mdFiles) {
   const raw = readFileSync(join(ROOT, rel), "utf8");
   const md = rewriteLinks(raw, rel);
-  let html = marked.parse(md);
-  // Mermaid: <pre><code class="language-mermaid"> → <pre class="mermaid">
-  html = html.replace(/<pre><code class="language-mermaid">([\s\S]*?)<\/code><\/pre>/g,
-    (m, code) => `<pre class="mermaid">${code}</pre>`);
+  const html = marked.parse(md);
   const title = (raw.split("\n").find((l) => l.startsWith("# ")) || rel).replace(/^#\s*/, "").trim();
   const outHref = rel.replace(/\.md$/, ".html");
   const outPath = join(ROOT, OUT, outHref);
   mkdirSync(dirname(outPath), { recursive: true });
-  writeFileSync(outPath, page(title, html + quizDelModulo(rel) + navDeModulo(rel), outHref), "utf8");
+  writeFileSync(outPath, page(title, dibujar(html) + quizDelModulo(rel) + navDeModulo(rel), outHref), "utf8");
   // Índice de búsqueda: título + texto plano (sin HTML, recortado). Se calcula
   // ANTES de añadir la autoevaluación: si no, buscar un término del temario
   // devolvería la pregunta —y su respuesta— en vez del contenido.
-  const plain = html.replace(/<[^>]+>/g, " ").replace(/&[a-z]+;/g, " ").replace(/\s+/g, " ").trim();
+  const plain = html.replace(MERMAID, " ").replace(/<[^>]+>/g, " ").replace(/&[a-z]+;/g, " ").replace(/\s+/g, " ").trim();
   searchIndex.push({ t: title, u: outHref, x: plain.slice(0, 600) });
   count++;
 }
@@ -655,13 +655,6 @@ var QUIZ = ${JSON.stringify(quiz.questions)};
 </script>`;
   writeFileSync(join(ROOT, OUT, "autoevaluacion.html"), page(quiz.title, quizBody, "autoevaluacion.html"), "utf8");
 }
-// Mermaid se sirve desde el propio sitio: Pages y las apps offline conservan
-// los diagramas sin depender de una CDN ni de conexión durante la lectura.
-mkdirSync(join(ROOT, OUT, "assets"), { recursive: true });
-cpSync(join(ROOT, "node_modules", "mermaid", "dist"), join(ROOT, OUT, "assets", "mermaid"), {
-  recursive: true,
-});
-
 // Copiar el manual PDF al sitio si existe (para servirlo en GitHub Pages).
 if (hasManual) {
   mkdirSync(join(ROOT, OUT, "manual"), { recursive: true });
