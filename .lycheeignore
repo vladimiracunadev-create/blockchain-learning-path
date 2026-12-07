@@ -34,3 +34,8 @@
 # desde los runners de GitHub en ejecuciones consecutivas (issue 31 y una ejecución
 # manual posterior). La exclusión se limita a esta portada.
 ^https://www\.sernac\.cl/?$
+
+# SBS (Perú): la portada responde HTTP 200 desde una red normal (tres intentos el
+# 2026-12-07), pero su protección antibots (Incapsula) devuelve 302 al agente de
+# lychee en los runners de GitHub (issue 41). La exclusión se limita a la portada.
+^https://www\.sbs\.gob\.pe/?$
