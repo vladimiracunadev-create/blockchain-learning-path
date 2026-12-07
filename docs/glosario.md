@@ -335,6 +335,24 @@ avanzada, custodia, EIP-7702 y rastreo de incidentes tienen su propio
 - **Control preventivo / detectivo**: el preventivo intenta impedir el error o abuso; el detectivo busca descubrirlo después. Una arquitectura robusta combina ambos.
 - **Riesgo residual**: exposición que permanece después de aplicar controles. Debe aceptarse, mitigarse más, transferirse o evitarse de forma explícita.
 
+## Historia, cultura y comunidades
+
+- **Cypherpunk**: movimiento que promueve garantizar la privacidad mediante criptografía desplegada; no equivale a criptoanarquismo.
+- **Criptoanarquismo**: tesis política de que la criptografía debilitaría la capacidad estatal de vigilar, censurar o recaudar; es una predicción y una preferencia, no una propiedad de un protocolo.
+- **Tecnolibertarismo**: familia de posiciones que une ideas libertarias con optimismo tecnológico.
+- **Soberanía monetaria**: potestad estatal sobre una moneda o, en la cultura bitcoiner, control personal de los fondos; hay que declarar cuál se usa.
+- **HODL**: mantener un activo pese a las caídas; nace de una errata de 2013 y no expresa por sí mismo una estrategia razonada.
+- **WAGMI / NGMI**: «lo lograremos» / «no lo logrará»; señales de pertenencia y exclusión.
+- **FUD**: miedo, incertidumbre y duda; usado como acusación no refuta la crítica.
+- **Diamond hands / paper hands**: elogio de quien no vende y burla de quien vende.
+- **Maximalismo**: posición de que una sola red merece legitimidad; puede apoyarse en argumentos técnicos o en identidad tribal.
+- **Degen**: etiqueta coloquial para quien asume riesgos altos en DeFi.
+- **Airdrop hunter**: quien actúa para calificar a repartos de tokens; con identidades fingidas es un ataque Sybil.
+- **Ballena (whale)**: entidad con una posición grande según un umbral declarado; una dirección no es una entidad.
+- **Bagholder**: quien conserva un activo muy depreciado; término despectivo.
+- **Shiller**: promotor de un activo, a menudo con interés no declarado.
+- **Nocoiner**: apodo para quien no posee criptoactivos; no equivale a escéptico informado.
+
 ## Confusiones que deben evitarse
 
 | No confundir | Distinción operativa |

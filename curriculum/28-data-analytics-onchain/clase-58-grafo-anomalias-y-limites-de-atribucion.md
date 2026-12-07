@@ -65,6 +65,21 @@ El techo del método es la **atribución**. El agrupamiento de direcciones se ap
 
 </details>
 
+### Ballenas y otras categorías sociales vistas desde los datos
+
+El lenguaje de la comunidad se cuela en los paneles: «las ballenas acumulan», «los HODLers no venden». Antes de repetirlo, convierte cada etiqueta en una definición operativa.
+
+| Etiqueta coloquial | Definición operativa posible | Qué puede fallar |
+|---|---|---|
+| Ballena | Entidad agrupada con saldo sobre un umbral declarado | Un intercambio custodia fondos de millones; una persona reparte entre muchas direcciones |
+| HODLer | Salidas sin gastar con antigüedad mayor a N días | Monedas perdidas parecen convicción |
+| Airdrop hunter | Direcciones con patrón coordinado de calificación | Usuarios legítimos con conducta parecida |
+| Shiller coordinado | Publicaciones y compras cercanas en el tiempo | Correlación sin pago ni acuerdo demostrado |
+
+Dos resultados muestran el valor y el límite de medirlo. Makarov y Schoar (NBER, 2021) combinaron datos de la cadena con información de intermediarios y encontraron una propiedad de bitcoin muy concentrada: del orden de las 10.000 mayores entidades reunían cerca de una cuarta parte del suministro en circulación a fines de 2020. El Boletín 69 del BIS (Cornelli y coautores, 2023) estimó que, en los episodios de Terra/Luna y FTX, los grandes tenedores tendieron a vender mientras los pequeños compraban, y que la mayoría de usuarios de aplicaciones en casi todas las economías habría perdido en bitcoin. Ambos trabajos dependen de heurísticas de agrupación y de datos aproximados: describen patrones, no identifican intenciones.
+
+> 🧪 **Ejercicio.** Calcula la concentración de un conjunto sintético de direcciones antes y después de agrupar las de un custodio. Explica cuánto cambia la conclusión y qué evidencia externa justificaría la agrupación.
+
 ## Gráfico pedagógico
 
 Recorre el gráfico en voz alta: identifica supuestos, transformaciones y el punto exacto donde aparece evidencia.
@@ -119,6 +134,8 @@ Profundiza en la [unidad 10 de criptografía aplicada](../../criptografia-aplica
 - Bitcoin: A Peer-to-Peer Electronic Cash System (§10, privacidad) — <https://bitcoin.org/bitcoin.pdf>
 - NIST/SEMATECH, *Correlation does not imply causation* — <https://www.itl.nist.gov/div898/handbook/ppc/section1/ppc136.htm>
 - NIST, *AI Risk Management Framework* — <https://www.nist.gov/itl/ai-risk-management-framework>
+- Makarov y Schoar, *Blockchain Analysis of the Bitcoin Market*, NBER w29396 — <https://www.nber.org/papers/w29396>
+- Cornelli et al., *Crypto shocks and retail losses*, BIS Bulletin 69 — <https://www.bis.org/publ/bisbull69.htm>
 
 Consulta además la [bibliografía razonada](../../docs/bibliografia.md), que declara procedencia y uso.
 

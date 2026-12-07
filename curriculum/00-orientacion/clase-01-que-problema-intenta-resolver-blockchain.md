@@ -70,6 +70,68 @@ La cadena de decisión, en orden. Basta un "no" para detenerse:
 
 </details>
 
+### De dónde viene la idea: cypherpunks, criptoanarquismo y tecnolibertarismo
+
+<!-- clase:1 -->
+
+Blockchain no apareció como una base de datos más. Llegó cargada de una discusión de décadas sobre privacidad, dinero y poder, y esa discusión explica por qué hoy hay personas que defienden una red como si defendieran una causa. Conviene separar tres corrientes que a menudo se mezclan.
+
+| Corriente | Definición simple | Definición más precisa | Texto o hito de referencia |
+|---|---|---|---|
+| **Cypherpunk** | Programar privacidad en vez de pedirla | Movimiento de criptógrafos y programadores, articulado en una lista de correo desde 1992, que sostiene que la privacidad en redes abiertas debe garantizarse con criptografía desplegada | Eric Hughes, *A Cypherpunk's Manifesto* (1993) |
+| **Criptoanarquismo** | La criptografía debilita el control del Estado | Tesis política según la cual el anonimato y los pagos no rastreables volverían impracticables parte de la fiscalidad y la censura | Timothy C. May, *The Crypto Anarchist Manifesto* (redactado en 1988) |
+| **Tecnolibertarismo** | La tecnología como vía para más libertad individual y menos intermediación | Familia amplia de posiciones que combina ideas libertarias con optimismo tecnológico; no es una organización ni un programa único | John Perry Barlow, *A Declaration of the Independence of Cyberspace* (1996) |
+
+No son sinónimos. Hughes define la privacidad como el poder de revelarse selectivamente al mundo: no pide secreto total ni abolir instituciones. May va más lejos y pronostica una transformación política. Y muchas personas que hoy construyen sobre blockchain no suscriben ninguna de las dos posturas: trabajan en liquidación bancaria, trazabilidad o identidad con supervisión pública, como verás en las clases 20 a 27.
+
+**Los antecedentes técnicos** muestran que Bitcoin fue una síntesis más que un invento aislado:
+
+| Año | Aporte | Qué resolvía | Qué dejaba abierto |
+|---|---|---|---|
+| 1983 | David Chaum, firmas ciegas | Dinero electrónico con privacidad del pagador | Exigía un banco emisor |
+| 1991 | Haber y Stornetta, sellado de tiempo encadenado | Evidenciar alteraciones de documentos | Quién ordena y publica |
+| 1997 | Adam Back, Hashcash | Imponer un coste computacional verificable | No era dinero transferible |
+| 1998 | Wei Dai, b-money | Boceto de dinero mantenido por los participantes | Sin mecanismo implementable de acuerdo |
+| 1998–2005 | Nick Szabo, bit gold | Escasez digital basada en trabajo | No llegó a desplegarse |
+| 2004 | Hal Finney, RPOW | Pruebas de trabajo reutilizables | Dependía de un servidor confiable |
+| 2008 | Satoshi Nakamoto, Bitcoin | Ordenar transacciones sin emisor ni servidor central | Escala, privacidad y gobierno |
+
+El propio whitepaper cita b-money, Hashcash, los trabajos de Haber y Stornetta y los árboles de Merkle. Satoshi lo difundió el 31 de octubre de 2008 en una lista de criptografía, heredera de ese mismo ambiente. Afirmar «Bitcoin nació del movimiento cypherpunk» es razonable como genealogía de ideas y personas; no autoriza a atribuir a Satoshi todas las opiniones de ese movimiento, porque el whitepaper es un texto técnico sobre pagos sin intermediario financiero y su doble gasto, no un manifiesto.
+
+**Cómo leer estas fuentes.** Un manifiesto es evidencia de lo que su autor quería, no de que ocurriera. David Golumbia, en *The Politics of Bitcoin* (2016), sostiene que buena parte del discurso sobre Bitcoin reproduce teorías monetarias de la derecha radical estadounidense: es una interpretación académica influyente y discutida, no un resultado empírico sobre cada usuario. Y una encuesta representativa en Estados Unidos (Auer y Tercero-Lucas, BIS Working Paper 951, 2021) no halló que quienes invertían en criptomonedas desconfiaran del efectivo o de la banca más que el resto. La conclusión útil es doble: la desconfianza está en el origen intelectual del sistema, pero no puede suponerse como motivo de quien hoy lo compra.
+
+> 🧪 **Ejercicio.** Toma una frase de cada manifiesto y clasifícala como *propiedad técnica comprobable*, *predicción* o *preferencia política*. Después indica qué observación permitiría darle o quitarle la razón. Si ninguna observación podría hacerlo, es una preferencia, y así debe presentarse.
+
+### Descentralización y soberanía monetaria: mecanismo frente a aspiración
+
+<!-- clase:1 -->
+
+La palabra «descentralización» nombra a la vez una propiedad de diseño y un ideal social. Mezclarlas es el origen de muchas malas decisiones.
+
+| Afirmación | Tipo | Cómo se comprueba | Límite |
+|---|---|---|---|
+| «Cualquiera puede ejecutar un nodo y validar las reglas» | Propiedad técnica | Instalarlo y sincronizar (clases 33–34) | Depende de requisitos de hardware y del software disponible |
+| «Nadie puede crear más de 21 millones de BTC» | Regla de consenso vigente | Leer y ejecutar el código del nodo | Las reglas cambian si la comunidad adopta otro software |
+| «Nadie puede censurar mi transacción» | Aspiración con soporte parcial | Medir concentración de productores de bloques | Un intermediario, una interfaz o un emisor de token sí pueden bloquear |
+| «Esto democratiza las finanzas» | Expectativa social | Datos de acceso, concentración y pérdidas | No se deduce del protocolo |
+| «Es dinero fuera del control de los gobiernos» | Tesis de soberanía monetaria | Observar rampas, custodia y regulación efectiva | La red puede ser autónoma y sus usuarios no |
+
+**Soberanía monetaria** tiene dos sentidos opuestos que conviene no confundir. En derecho y economía suele significar la potestad de un Estado sobre su moneda (emisión, unidad de cuenta, política monetaria). En la cultura de Bitcoin suele significar lo contrario: la capacidad de una persona de guardar y transferir valor sin permiso de terceros, resumida en el lema *not your keys, not your coins*. Cuando El Salvador declaró bitcoin moneda de curso legal en 2021 —y en 2025 modificó la ley para retirar su aceptación obligatoria— ambas acepciones chocaron en un mismo debate. La autocustodia, además, traslada responsabilidades: perder la clave no tiene mesa de ayuda (clase 4 y clase 53).
+
+**La cultura de código abierto** aporta el tercer ingrediente. El software publicado con licencia libre permite auditarlo, copiarlo y bifurcarlo. Eso crea una salida real para quien disiente, pero no reparte automáticamente el poder: unas pocas personas suelen revisar y fusionar los cambios, y copiar el código es mucho más fácil que trasladar usuarios, liquidez, infraestructura y reputación. Los procesos BIP y EIP son foros públicos de propuesta; un número asignado no equivale a aprobación ni a despliegue.
+
+```mermaid
+flowchart LR
+  I["Ideas: privacidad, dinero sin emisor"] --> C["Código abierto"]
+  C --> R["Reglas verificables por un nodo"]
+  C --> K["Comunidad: valores, relatos, incentivos"]
+  K -->|decide qué software ejecutar| R
+  K --> E["Expectativas sobre libertad y riqueza"]
+  R -.no garantiza.-> E
+```
+
+La flecha punteada es la lección de la clase: el protocolo garantiza reglas de validación bajo supuestos concretos; no garantiza adopción, precio, justicia ni libertad.
+
 ## Gráfico pedagógico
 
 Recorre el gráfico en voz alta: identifica supuestos, transformaciones y el punto exacto donde aparece evidencia.
@@ -109,6 +171,14 @@ Vuelve al caso inicial, elige el error más peligroso y describe una comprobaci�
 - Kevin Werbach, *The Blockchain and the New Architecture of Trust*, MIT Press — <https://mitpress.mit.edu/>
 - Arvind Narayanan et al., *Bitcoin and Cryptocurrency Technologies* — <https://bitcoinbook.cs.princeton.edu/>
 - Fuente primaria: Satoshi Nakamoto, *Bitcoin: A Peer-to-Peer Electronic Cash System* — <https://bitcoin.org/bitcoin.pdf>
+- Eric Hughes, *A Cypherpunk's Manifesto* — <https://activism.net/cypherpunk/manifesto.html>
+- Timothy C. May, *The Crypto Anarchist Manifesto* — <https://activism.net/cypherpunk/crypto-anarchy.html>
+- J. P. Barlow, *A Declaration of the Independence of Cyberspace* — <https://www.eff.org/cyberspace-independence>
+- Auer y Tercero-Lucas, *Distrust or speculation?*, BIS Working Paper 951 — <https://www.bis.org/publ/work951.htm>
+- Jacob Evans, *Crypto-bros: anthropological and theological perspectives on cryptocurrency* (tesis, Oxford, 2024) — <https://ora.ox.ac.uk/objects/uuid:7c259f61-1032-490c-a076-2fc13446f90c>
+- Merkley et al., *Crypto-influencers*, Review of Accounting Studies (2024) — <https://doi.org/10.1007/s11142-024-09838-4>
+- A. Jagolinzer, *Market and regulatory implications of social identity cohorts*, Review of Accounting Studies (2024) — <https://doi.org/10.1007/s11142-024-09837-5>
+- GameKyuubi, *I AM HODLING* (fuente primaria del término, 2013) — <https://bitcointalk.org/index.php?topic=375643.0>
 
 Consulta además la [bibliografía razonada](../../docs/bibliografia.md), que declara procedencia y uso.
 

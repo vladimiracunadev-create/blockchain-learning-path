@@ -63,8 +63,10 @@ function splitFoundation(text, classes) {
   if (pieces.length < 2) pieces = deep.split(/\n\s*\n/).map((part) => part.trim()).filter(Boolean);
   const assigned = [[], []];
   for (const piece of pieces) {
+    // Un fragmento puede fijar su clase con <!-- clase:N -->; si no, decide la relevancia.
+    const fixed = classes.findIndex((item) => piece.includes(`<!-- clase:${item.id} -->`));
     const scores = classes.map((item) => relevance(piece, item));
-    assigned[scores[1] > scores[0] ? 1 : 0].push(piece);
+    assigned[fixed >= 0 ? fixed : scores[1] > scores[0] ? 1 : 0].push(piece);
   }
   for (const empty of [0, 1]) {
     if (assigned[empty].length) continue;

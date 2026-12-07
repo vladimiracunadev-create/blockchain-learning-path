@@ -105,6 +105,21 @@ puede coexistir con liquidez dos órdenes de magnitud menor y colapsar cuando ll
 
 Trabaja en entorno local, regtest, signet o testnet según corresponda. Conserva entradas, comandos, salidas y bloque o instante de corte. Una captura aislada no demuestra reproducibilidad.
 
+### Cultura DeFi: del *yield farming* al *degen*
+
+En 2020 el reparto de tokens de gobierno a quien aportaba liquidez o pedía prestado (*liquidity mining*) disparó una cultura de búsqueda de rendimiento. **DeFi degen** (de *degenerate*) nombra, a veces con orgullo irónico, a quien entra en protocolos nuevos sin auditoría ni historia. Es una etiqueta de subcultura, no un rol del protocolo: el contrato no distingue entre un tesorero prudente y un degen.
+
+| Relato habitual | Qué hay que comprobar en el mecanismo |
+|---|---|
+| «El APY es altísimo» | De dónde sale: comisiones pagadas por usuarios o emisión de tokens que diluye |
+| «La liquidez está asegurada» | Quién puede retirarla, plazo del bloqueo y profundidad real |
+| «Es descentralizado» | Claves de actualización, oráculo e interfaz |
+| «La comunidad no venderá» | Concentración, desbloqueos y flujos observables |
+
+La cultura importa técnicamente porque cambia la carga sobre el diseño: capital que entra por incentivos puede salir cuando terminan, y la liquidez que parecía estable desaparece justo cuando el precio se mueve. Un informe serio separa rendimiento por actividad de rendimiento por subsidio y declara qué ocurre si la emisión se detiene.
+
+> 🧪 **Ejercicio.** Con las cifras del caso de esta clase, calcula cuánto del rendimiento anunciado sobrevive si el token de incentivo cae un 80 % y la mitad de la liquidez se retira. Redacta la conclusión sin usar jerga del ambiente.
+
 ## Gráfico pedagógico
 
 Recorre el gráfico en voz alta: identifica supuestos, transformaciones y el punto exacto donde aparece evidencia.

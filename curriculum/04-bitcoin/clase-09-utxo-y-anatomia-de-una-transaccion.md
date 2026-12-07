@@ -172,6 +172,9 @@ Profundiza en la [unidad 04 de criptografía aplicada](../../criptografia-aplica
 - Antonopoulos, Osuntokun y Pickhardt, *Mastering the Lightning Network*, cap. introductorio — <https://github.com/lnbook/lnbook>
 - Fuente primaria: whitepaper de Bitcoin — <https://bitcoin.org/bitcoin.pdf>
 - Fuente primaria: repositorio de BIPs — <https://github.com/bitcoin/bips>
+- BIP 141, *Segregated Witness* — <https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki>
+- BIP 148, activación obligatoria de SegWit por los usuarios — <https://github.com/bitcoin/bips/blob/master/bip-0148.mediawiki>
+- GameKyuubi, *I AM HODLING* (fuente primaria del término, 2013) — <https://bitcointalk.org/index.php?topic=375643.0>
 
 Consulta además la [bibliografía razonada](../../docs/bibliografia.md), que declara procedencia y uso.
 

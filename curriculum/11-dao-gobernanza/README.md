@@ -184,6 +184,36 @@ Todo en un bloque. Y ahora, dónde se rompe la cadena según qué defensa esté 
 
 </details>
 
+### La comunidad como parte del gobierno: The DAO, Steem y las DAO actuales
+
+<!-- clase:24 -->
+
+Un contrato *Governor* describe cómo se cuentan votos. No describe quién se siente con derecho a decidir, quién participa ni qué hace la minoría que pierde. Eso es gobierno social, y a veces pesa más que el código.
+
+| Caso | Qué ocurrió | Mecanismo técnico | Mecanismo social |
+|---|---|---|---|
+| **The DAO (2016)** | Un fondo colectivo fue drenado en unos 3,6 millones de ETH por una falla de reentrada | Hard fork de julio de 2016 que movió los fondos a un contrato de devolución | Choque entre «el código es la ley» y «la comunidad corrige un daño»; la cadena sin intervenir siguió como Ethereum Classic |
+| **Steem y Hive (2020)** | Tras la compra de la empresa Steemit, se usaron tokens, incluidos depósitos en intercambios, para elegir validadores | Voto ponderado por stake | Parte de la comunidad bifurcó y creó Hive, excluyendo del reparto a ciertas cuentas |
+| **Beanstalk (2022)** | Voto comprado con un préstamo relámpago vació la tesorería | Poder de voto sin demora | La legalidad formal del voto no lo hizo legítimo |
+
+En The DAO hubo señales de apoyo con una participación pequeña del suministro. La lección no es qué bando tenía razón, sino que **una red que se declara inmutable puede cambiar si suficientes participantes ejecutan otro software**, y que quien disiente puede quedarse en la otra rama con menos recursos.
+
+**Formación de comunidades DAO.** Una DAO suele reunir perfiles con intereses distintos:
+
+| Participante | Qué busca | Cómo influye |
+|---|---|---|
+| Contribuyentes y desarrolladores | Que el protocolo funcione y financie su trabajo | Redactan e implementan |
+| Delegados | Reputación e influencia | Concentran votos ajenos |
+| Grandes tenedores e inversores | Retorno y control de riesgo | Deciden umbrales y quórum |
+| Usuarios | Un servicio estable | Se van o se quedan; a menudo no votan |
+| Especuladores | Precio | Compran y venden poder de voto |
+
+**Qué muestran los datos.** Feichtinger y coautores (2023) estudiaron la gobernanza on-chain de 21 DAO y encontraron derechos de voto muy concentrados y un coste monetario relevante de gobernar on-chain. Barbereau y coautores (2023), sobre protocolos DeFi, describen baja participación y sostienen que el voto proporcional a tokens transables tiende al gobierno de una minoría. Son resultados sobre muestras y periodos concretos: repite la medición antes de aplicarlos a otra organización.
+
+**Código abierto y poder.** Fuera del contrato quedan decisiones decisivas: quién fusiona cambios, quién controla la interfaz, el dominio, el foro y las claves de emergencia. Una gobernanza puede ser abierta en el voto y cerrada en todo lo demás.
+
+> 🧪 **Ejercicio.** Dibuja para una DAO ficticia dos organigramas: el **formal** (contratos, umbrales, demora) y el **efectivo** (quién redacta, quién tiene votos delegados, quién puede publicar la interfaz). Calcula el número mínimo de entidades que aprueban una propuesta con la participación media, no con el suministro total, y propone una medida para la diferencia que encuentres, indicando su coste.
+
 ## 🧪 Laboratorio guiado
 
 > 🧪 Estas prácticas están catalogadas y **resueltas paso a paso** en el [catálogo de laboratorios](../../labs/CATALOG.md).
@@ -232,6 +262,9 @@ Diseña e implementa una DAO en la que una propuesta crítica requiera votación
 - Snapshot, *Documentación* — <https://docs.snapshot.org/>
 - Voshmgir, *Token Economy* — <https://github.com/Token-Economy-Book/3rdEdition-English>
 - Fuente primaria: OpenZeppelin Governor y Compound Governor Bravo (documentación enlazada arriba) — <https://docs.openzeppelin.com/contracts/governance>
+- Ethereum Foundation, *Hard Fork Completed* (2016) — <https://blog.ethereum.org/2016/07/20/hard-fork-completed>
+- Feichtinger et al., *The Hidden Shortcomings of (D)AOs* — <https://arxiv.org/abs/2302.12125>
+- Barbereau et al., *Decentralised Finance's timocratic governance* — <https://orbilu.uni.lu/bitstream/10993/54911/1/DeFi%20paper.pdf>
 
 ## ✅ Criterio de dominio
 
