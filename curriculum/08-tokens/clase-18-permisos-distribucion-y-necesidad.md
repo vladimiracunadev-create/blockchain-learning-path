@@ -59,6 +59,25 @@ El documento de lanzamiento simulado debe separar afirmaciones verificables, asp
 y prohibiciones: nunca promete precio, “salida” ni riqueza, y conserva quién aprobó cada
 mensaje.
 
+### Comunidad y distribución: quién recibe el token y por qué
+
+La forma de repartir un token crea la comunidad que luego lo gobierna.
+
+| Mecanismo | Quién tiende a recibir | Comportamiento que incentiva | Riesgo |
+|---|---|---|---|
+| Minería o emisión por trabajo o stake | Quien aporta recursos | Operar la red | Economías de escala concentran |
+| Venta privada o pública | Quien tiene capital y acceso | Entrar temprano | Asimetría de precio y desbloqueos |
+| Asignación a equipo e inversores | Fundadores y financiadores | Construir, y también salir al vencer el *vesting* | Control efectivo concentrado |
+| *Airdrop* retroactivo | Usuarios anteriores a un corte | Premiar uso pasado | Venta inmediata |
+| Puntos y *airdrop* anunciado | Quien maximiza la métrica | Actividad artificial | Sybil y volumen inflado |
+| Lanzamiento de memecoin | Quien llega primero, a menudo bots | Atención y velocidad | Salida de los iniciales contra los tardíos |
+
+En septiembre de 2020 Uniswap distribuyó UNI de forma retroactiva, con 400 unidades por dirección que hubiera usado el protocolo antes de la fecha de corte. El caso popularizó la expectativa de que usar un protocolo podría premiarse, y con ella la figura del **airdrop hunter**: quien interactúa para calificar. Cuando una sola persona opera cientos de direcciones fingiendo ser muchas usuarias hay un **ataque Sybil**. Las defensas (antigüedad, actividad variada, vínculos entre direcciones, atestaciones) tienen falsos positivos que excluyen a usuarios legítimos y plantean costes de privacidad.
+
+**Percepción de utilidad y valor.** Un tenedor puede valorar un token por su función, por pertenecer al grupo, por la expectativa de reventa o por una mezcla. Solo la primera se prueba con el contrafactual de esta clase. En una colección NFT, el contrato acredita qué dirección controla un identificador; no acredita derechos de autor, permanencia de la imagen ni demanda futura.
+
+> 🧪 **Ejercicio.** Diseña dos repartos para el mismo caso: uno que premie uso pasado y otro con puntos anunciados. Para cada uno escribe a quién atrae, cómo lo atacarías en una simulación local y qué métrica revelaría que la comunidad obtenida solo esperaba vender.
+
 ## Gráfico pedagógico
 
 Recorre el gráfico en voz alta: identifica supuestos, transformaciones y el punto exacto donde aparece evidencia.
@@ -130,6 +149,7 @@ Profundiza en la [unidad 05 de criptografía aplicada](../../criptografia-aplica
 - Antonopoulos & Wood, *Mastering Ethereum*, cap. sobre tokens — <https://github.com/ethereumbook/ethereumbook>
 - Fuente primaria: ERC-2612, *`permit` — aprobaciones firmadas (712)* — <https://eips.ethereum.org/EIPS/eip-2612>
 - CFTC, *Customer Advisory: Beware Virtual Currency Pump-and-Dump Schemes* — <https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/beware_virtual_currency_pump_dump.html>
+- Uniswap Labs, *Introducing UNI* — <https://blog.uniswap.org/uni>
 
 Consulta además la [bibliografía razonada](../../docs/bibliografia.md), que declara procedencia y uso.
 

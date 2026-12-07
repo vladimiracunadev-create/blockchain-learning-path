@@ -152,6 +152,141 @@ La cadena de decisión, en orden. Basta un "no" para detenerse:
 
 </details>
 
+### De dónde viene la idea: cypherpunks, criptoanarquismo y tecnolibertarismo
+
+<!-- clase:1 -->
+
+Blockchain no apareció como una base de datos más. Llegó cargada de una discusión de décadas sobre privacidad, dinero y poder, y esa discusión explica por qué hoy hay personas que defienden una red como si defendieran una causa. Conviene separar tres corrientes que a menudo se mezclan.
+
+| Corriente | Definición simple | Definición más precisa | Texto o hito de referencia |
+|---|---|---|---|
+| **Cypherpunk** | Programar privacidad en vez de pedirla | Movimiento de criptógrafos y programadores, articulado en una lista de correo desde 1992, que sostiene que la privacidad en redes abiertas debe garantizarse con criptografía desplegada | Eric Hughes, *A Cypherpunk's Manifesto* (1993) |
+| **Criptoanarquismo** | La criptografía debilita el control del Estado | Tesis política según la cual el anonimato y los pagos no rastreables volverían impracticables parte de la fiscalidad y la censura | Timothy C. May, *The Crypto Anarchist Manifesto* (redactado en 1988) |
+| **Tecnolibertarismo** | La tecnología como vía para más libertad individual y menos intermediación | Familia amplia de posiciones que combina ideas libertarias con optimismo tecnológico; no es una organización ni un programa único | John Perry Barlow, *A Declaration of the Independence of Cyberspace* (1996) |
+
+No son sinónimos. Hughes define la privacidad como el poder de revelarse selectivamente al mundo: no pide secreto total ni abolir instituciones. May va más lejos y pronostica una transformación política. Y muchas personas que hoy construyen sobre blockchain no suscriben ninguna de las dos posturas: trabajan en liquidación bancaria, trazabilidad o identidad con supervisión pública, como verás en las clases 20 a 27.
+
+**Los antecedentes técnicos** muestran que Bitcoin fue una síntesis más que un invento aislado:
+
+| Año | Aporte | Qué resolvía | Qué dejaba abierto |
+|---|---|---|---|
+| 1983 | David Chaum, firmas ciegas | Dinero electrónico con privacidad del pagador | Exigía un banco emisor |
+| 1991 | Haber y Stornetta, sellado de tiempo encadenado | Evidenciar alteraciones de documentos | Quién ordena y publica |
+| 1997 | Adam Back, Hashcash | Imponer un coste computacional verificable | No era dinero transferible |
+| 1998 | Wei Dai, b-money | Boceto de dinero mantenido por los participantes | Sin mecanismo implementable de acuerdo |
+| 1998–2005 | Nick Szabo, bit gold | Escasez digital basada en trabajo | No llegó a desplegarse |
+| 2004 | Hal Finney, RPOW | Pruebas de trabajo reutilizables | Dependía de un servidor confiable |
+| 2008 | Satoshi Nakamoto, Bitcoin | Ordenar transacciones sin emisor ni servidor central | Escala, privacidad y gobierno |
+
+El propio whitepaper cita b-money, Hashcash, los trabajos de Haber y Stornetta y los árboles de Merkle. Satoshi lo difundió el 31 de octubre de 2008 en una lista de criptografía, heredera de ese mismo ambiente. Afirmar «Bitcoin nació del movimiento cypherpunk» es razonable como genealogía de ideas y personas; no autoriza a atribuir a Satoshi todas las opiniones de ese movimiento, porque el whitepaper es un texto técnico sobre pagos sin intermediario financiero y su doble gasto, no un manifiesto.
+
+**Cómo leer estas fuentes.** Un manifiesto es evidencia de lo que su autor quería, no de que ocurriera. David Golumbia, en *The Politics of Bitcoin* (2016), sostiene que buena parte del discurso sobre Bitcoin reproduce teorías monetarias de la derecha radical estadounidense: es una interpretación académica influyente y discutida, no un resultado empírico sobre cada usuario. Y una encuesta representativa en Estados Unidos (Auer y Tercero-Lucas, BIS Working Paper 951, 2021) no halló que quienes invertían en criptomonedas desconfiaran del efectivo o de la banca más que el resto. La conclusión útil es doble: la desconfianza está en el origen intelectual del sistema, pero no puede suponerse como motivo de quien hoy lo compra.
+
+> 🧪 **Ejercicio.** Toma una frase de cada manifiesto y clasifícala como *propiedad técnica comprobable*, *predicción* o *preferencia política*. Después indica qué observación permitiría darle o quitarle la razón. Si ninguna observación podría hacerlo, es una preferencia, y así debe presentarse.
+
+### Descentralización y soberanía monetaria: mecanismo frente a aspiración
+
+<!-- clase:1 -->
+
+La palabra «descentralización» nombra a la vez una propiedad de diseño y un ideal social. Mezclarlas es el origen de muchas malas decisiones.
+
+| Afirmación | Tipo | Cómo se comprueba | Límite |
+|---|---|---|---|
+| «Cualquiera puede ejecutar un nodo y validar las reglas» | Propiedad técnica | Instalarlo y sincronizar (clases 33–34) | Depende de requisitos de hardware y del software disponible |
+| «Nadie puede crear más de 21 millones de BTC» | Regla de consenso vigente | Leer y ejecutar el código del nodo | Las reglas cambian si la comunidad adopta otro software |
+| «Nadie puede censurar mi transacción» | Aspiración con soporte parcial | Medir concentración de productores de bloques | Un intermediario, una interfaz o un emisor de token sí pueden bloquear |
+| «Esto democratiza las finanzas» | Expectativa social | Datos de acceso, concentración y pérdidas | No se deduce del protocolo |
+| «Es dinero fuera del control de los gobiernos» | Tesis de soberanía monetaria | Observar rampas, custodia y regulación efectiva | La red puede ser autónoma y sus usuarios no |
+
+**Soberanía monetaria** tiene dos sentidos opuestos que conviene no confundir. En derecho y economía suele significar la potestad de un Estado sobre su moneda (emisión, unidad de cuenta, política monetaria). En la cultura de Bitcoin suele significar lo contrario: la capacidad de una persona de guardar y transferir valor sin permiso de terceros, resumida en el lema *not your keys, not your coins*. Cuando El Salvador declaró bitcoin moneda de curso legal en 2021 —y en 2025 modificó la ley para retirar su aceptación obligatoria— ambas acepciones chocaron en un mismo debate. La autocustodia, además, traslada responsabilidades: perder la clave no tiene mesa de ayuda (clase 4 y clase 53).
+
+**La cultura de código abierto** aporta el tercer ingrediente. El software publicado con licencia libre permite auditarlo, copiarlo y bifurcarlo. Eso crea una salida real para quien disiente, pero no reparte automáticamente el poder: unas pocas personas suelen revisar y fusionar los cambios, y copiar el código es mucho más fácil que trasladar usuarios, liquidez, infraestructura y reputación. Los procesos BIP y EIP son foros públicos de propuesta; un número asignado no equivale a aprobación ni a despliegue.
+
+```mermaid
+flowchart LR
+  I["Ideas: privacidad, dinero sin emisor"] --> C["Código abierto"]
+  C --> R["Reglas verificables por un nodo"]
+  C --> K["Comunidad: valores, relatos, incentivos"]
+  K -->|decide qué software ejecutar| R
+  K --> E["Expectativas sobre libertad y riqueza"]
+  R -.no garantiza.-> E
+```
+
+La flecha punteada es la lección de la clase: el protocolo garantiza reglas de validación bajo supuestos concretos; no garantiza adopción, precio, justicia ni libertad.
+
+### Comunidades y participantes: no todas las etiquetas son del mismo tipo
+
+<!-- clase:2 -->
+
+Para decidir y comunicar necesitas saber quién habla. El error habitual es poner en una sola lista a un validador, un maximalista y un «crypto bro», como si fueran especies comparables. Aquí se separan cinco tipos de categoría, y una misma persona puede ocupar varias a la vez.
+
+| Tipo de categoría | Responde a | Ejemplos | Cómo se evidencia |
+|---|---|---|---|
+| **Rol técnico** | Qué función cumple en el sistema | desarrollador, operador de nodo, minero, validador, auditor | Código, bloques, firmas, informes |
+| **Función económica** | Qué posición tiene en el mercado | proveedor de liquidez, emisor, intermediario, ballena | Saldos y flujos, con incertidumbre de atribución |
+| **Movimiento o ideología** | Qué quiere que ocurra en la sociedad | cypherpunk, criptoanarquismo, tecnolibertarismo | Textos, organizaciones, argumentos |
+| **Subcultura o identidad** | Con quién se identifica y cómo habla | bitcoiners, comunidad Ethereum, comunidades NFT | Lenguaje, rituales, símbolos, pertenencia declarada |
+| **Etiqueta coloquial** | Cómo lo llaman, a menudo para burlarse o elogiar | crypto bro, degen, nocoiner, shiller, bagholder | Solo el uso del lenguaje; no diagnostica a nadie |
+
+El mapa de las etiquetas que escucharás:
+
+| Término | Significado habitual | Tipo | Precaución |
+|---|---|---|---|
+| **Crypto OG** | Participante de las primeras etapas | Identidad, estatus | La antigüedad no equivale a competencia |
+| **HODLer** | Quien mantiene el activo pese a las caídas | Conducta convertida en identidad | Mantener no es en sí prudente ni imprudente |
+| **Bitcoin maximalist** | Sostiene que solo Bitcoin tiene legitimidad monetaria | Posición ideológica y técnica | Va desde argumentos sobre seguridad hasta hostilidad tribal |
+| **Ethereum maximalist** | Ve en Ethereum la plataforma que debe concentrar la actividad | Posición análoga, menos usada | Suele ser un rótulo que ponen otros |
+| **Web3 evangelist** | Promueve la visión de una web con propiedad basada en tokens | Rol de divulgación o marketing | Preguntar quién financia y qué posee |
+| **Crypto bro** | Estereotipo de entusiasta ruidoso, masculinizado y centrado en ganar dinero | Etiqueta coloquial, a menudo peyorativa | Aplicada a una persona concreta es un juicio, no un dato |
+| **NFT bro** | Variante del anterior ligada a colecciones | Etiqueta coloquial | No describe al conjunto de artistas o coleccionistas |
+| **DeFi degen** | Quien asume riesgos altos en protocolos nuevos; a veces se autodenomina así | Subcultura y autoironía | La broma puede normalizar pérdidas |
+| **Airdrop hunter** | Opera protocolos para optar a repartos de tokens | Estrategia económica | Si simula muchas identidades es un ataque Sybil (clase 18) |
+| **Whale (ballena)** | Entidad con una posición grande | Función económica | El umbral es convencional y una dirección no es una persona (clase 58) |
+| **Bagholder** | Quien se queda con un activo muy depreciado | Etiqueta coloquial | Describe un resultado, a veces para ridiculizar a la víctima |
+| **Shiller** | Quien promociona un activo, a menudo con interés no declarado | Conducta | El pago oculto puede ser ilícito según la jurisdicción |
+| **Crypto influencer** | Creador de contenido con audiencia sobre criptoactivos | Rol mediático | Audiencia no es pericia |
+| **Nocoiner** | Quien no posee criptoactivos y suele criticarlos | Etiqueta del grupo interno hacia fuera | Convierte una postura en defecto personal |
+| **Crypto skeptic** | Cuestiona utilidad, riesgos o afirmaciones del sector | Posición intelectual | No es ignorancia: incluye académicos, ingenieros y supervisores |
+
+También encontrarás *builders* (autoidentificación de quienes desarrollan, usada para distanciarse de la especulación), *flippers* (reventa rápida), *normies* (ajenos a la subcultura), *exit liquidity* (compradores que permiten salir a quien entró antes) y *anon* o participante seudónimo con reputación propia.
+
+Los estudios dan matices que las etiquetas borran. La tesis de maestría de Jacob Evans en Oxford (*Crypto-bros*, 2024) es una etnografía digital con lentes antropológicas y teológicas que interpreta la criptomoneda como un fenómeno esencialmente social, sostenido por comunidades en línea que se definen frente a las finanzas centralizadas. Es una lectura interpretativa de las comunidades observadas, no una medición de la población que posee criptoactivos.
+
+### Lenguaje, memes e identidad colectiva
+
+<!-- clase:2 -->
+
+Una jerga compartida hace tres cosas: abrevia, señala pertenencia y desalienta ciertas preguntas. Aprende a detectar la tercera.
+
+| Expresión | Origen o sentido | Función social | Pregunta que puede estar tapando |
+|---|---|---|---|
+| **HODL** | Errata de *holding* en un hilo del foro Bitcointalk, diciembre de 2013; la lectura *hold on for dear life* es posterior | Convertir aguantar en virtud | ¿Cuál es el motivo para mantener y cuándo dejaría de valer? |
+| **WAGMI / NGMI** | *We're all gonna make it* / *not gonna make it* | Premiar la lealtad y marcar al que duda | ¿Quiénes son «todos» y quién vende a quién? |
+| **FOMO** | *Fear of missing out*: miedo a quedar fuera | Acelerar la decisión | ¿Qué pasa si espero una semana? |
+| **FUD** | *Fear, uncertainty and doubt*, expresión anterior a las criptomonedas | Desacreditar la crítica | ¿La objeción es falsa o solo incómoda? |
+| **Diamond hands / paper hands** | Quien no vende / quien vende ante la caída | Premiar el riesgo y avergonzar la salida | ¿Quién gana si yo no vendo? |
+| **To the moon** | Expectativa de subida extrema | Celebrar en grupo | ¿Sobre qué mecanismo descansa la expectativa? |
+| **gm, ser, fren** | Saludos y registro afectuoso propios del ambiente | Rito de pertenencia | Ninguna por sí misma: no todo es manipulación |
+
+**Memes y memecoins.** Un meme es una unidad cultural que se copia y transforma; una memecoin usa uno como punto de coordinación. Dogecoin nació en 2013 como parodia y desarrolló comunidad, donaciones y uso propios. El meme explica la atención; no crea derechos, ingresos ni liquidez (clase 18 y clase 39).
+
+**Identidad social y tribalismo.** La teoría de la identidad social (Tajfel y Turner) propone que las personas derivan parte de su autoestima de los grupos a los que pertenecen y tienden a favorecer al propio. Aplicada aquí es una **hipótesis explicativa** razonable de por qué una crítica técnica se vive como agresión. Alan Jagolinzer, comentando la investigación sobre influencers en *Review of Accounting Studies* (2024), argumenta que para algunos inversores participar satisface necesidades de identidad además de las financieras, y pide investigar si esas cohortes influyen en precios y en la confianza en los reguladores: es una discusión teórica que propone preguntas, no una prueba de causalidad.
+
+**Qué se ha medido sobre influencers.** Merkley, Pacelli, Piorkowski y Williams (*Review of Accounting Studies*, 2024) analizaron cerca de 36.000 mensajes de 180 cuentas influyentes sobre más de 1.600 criptoactivos hasta diciembre de 2022. Encontraron retornos iniciales positivos seguidos de retornos significativamente negativos en horizontes más largos, con peor resultado en quienes se presentaban como expertos. Los autores señalan que el patrón es compatible con esquemas de inflar y vender, y que como mínimo los consejos tienen poco valor de inversión a largo plazo; no demuestran la intención de cada autor.
+
+**Narrativas de riqueza, libertad y descentralización.** Las tres son poderosas porque cada una tiene un núcleo verdadero: algunas personas ganaron mucho, la autocustodia permite transferir sin intermediario y existen redes sin operador único. El salto engañoso es generalizar: de «hubo ganadores» a «ganarás», de «puedo firmar solo» a «soy libre», de «hay miles de nodos» a «nadie manda».
+
+> 🧪 **Ejercicio.** Elige una publicación promocional ficticia o anonimizada. Subraya en tres colores las afirmaciones **verificables**, las **expectativas** y las **señales de pertenencia o urgencia**. Reescríbela para un comité no técnico conservando solo lo que puedas respaldar, y declara quién se beneficia si la audiencia actúa. No investigues ni etiquetes a personas reales.
+
+#### Cómo clasificar lo que lees sobre cultura blockchain
+
+| Nivel de evidencia | Ejemplo de esta clase | Qué puedes concluir |
+|---|---|---|
+| **Resultado empírico** | Retornos posteriores a mensajes de influencers; encuesta sobre desconfianza | Lo observado en esa muestra y periodo |
+| **Interpretación sociológica** | Etnografía de comunidades; lectura política de Golumbia | Un marco para entender, discutible |
+| **Hipótesis** | La identidad de grupo reduce la disposición a vender | Algo que aún habría que contrastar |
+| **Opinión o promoción** | «Esta comunidad cambiará el mundo» | Que alguien lo dice, y con qué interés |
+
 ## 🧪 Laboratorio guiado
 
 > 🧪 Estas prácticas están catalogadas y **resueltas paso a paso** en el [catálogo de laboratorios](../../labs/CATALOG.md).
@@ -202,6 +337,14 @@ Redacta una recomendación de una página por cada uno de los tres casos, respon
 - Kevin Werbach, *The Blockchain and the New Architecture of Trust*, MIT Press — <https://mitpress.mit.edu/>
 - Arvind Narayanan et al., *Bitcoin and Cryptocurrency Technologies* — <https://bitcoinbook.cs.princeton.edu/>
 - Fuente primaria: Satoshi Nakamoto, *Bitcoin: A Peer-to-Peer Electronic Cash System* — <https://bitcoin.org/bitcoin.pdf>
+- Eric Hughes, *A Cypherpunk's Manifesto* — <https://activism.net/cypherpunk/manifesto.html>
+- Timothy C. May, *The Crypto Anarchist Manifesto* — <https://activism.net/cypherpunk/crypto-anarchy.html>
+- J. P. Barlow, *A Declaration of the Independence of Cyberspace* — <https://www.eff.org/cyberspace-independence>
+- Auer y Tercero-Lucas, *Distrust or speculation?*, BIS Working Paper 951 — <https://www.bis.org/publ/work951.htm>
+- Jacob Evans, *Crypto-bros: anthropological and theological perspectives on cryptocurrency* (tesis, Oxford, 2024) — <https://ora.ox.ac.uk/objects/uuid:7c259f61-1032-490c-a076-2fc13446f90c>
+- Merkley et al., *Crypto-influencers*, Review of Accounting Studies (2024) — <https://doi.org/10.1007/s11142-024-09838-4>
+- A. Jagolinzer, *Market and regulatory implications of social identity cohorts*, Review of Accounting Studies (2024) — <https://doi.org/10.1007/s11142-024-09837-5>
+- GameKyuubi, *I AM HODLING* (fuente primaria del término, 2013) — <https://bitcointalk.org/index.php?topic=375643.0>
 
 ## ✅ Criterio de dominio
 

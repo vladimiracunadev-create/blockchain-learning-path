@@ -1,6 +1,6 @@
 {
   "name": "@blockchain-course/lab-criptografia-aplicada",
-  "version": "0.16.0",
+  "version": "0.17.0",
   "private": true,
   "type": "module",
   "description": "Prácticas CA01-CA20 de criptografía aplicada. Datos sintéticos, sin red.",
@@ -13,6 +13,6 @@
     "@noble/curves": "^2.4.0",
     "@noble/hashes": "^2.4.0",
     "@noble/post-quantum": "^0.7.1",
-    "viem": "^2.58.2"
+    "viem": "^2.58.8"
   }
 }

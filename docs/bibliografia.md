@@ -159,6 +159,28 @@ legalmente gratuita, se enlaza esa.
 
 Las fuentes primarias de la ampliación (NIST, IETF, OWASP, BIP y EIP) se citan en cada [unidad](../criptografia-aplicada/README.md) y se enlazan con clase, práctica y prueba en la [trazabilidad](../criptografia-aplicada/TRAZABILIDAD.md). Estado verificado el 2026-12-02; destaca que [RFC 9846](https://www.rfc-editor.org/info/rfc9846) reemplazó a RFC 8446 y que [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final) ya es final.
 
+## Historia, cultura y comunidades
+
+Los manifiestos prueban intenciones; las etnografías y los ensayos ofrecen interpretaciones; los estudios cuantitativos valen para su muestra y periodo.
+
+- Eric Hughes, *A Cypherpunk's Manifesto* — <https://activism.net/cypherpunk/manifesto.html>
+- Timothy C. May, *The Crypto Anarchist Manifesto* — <https://activism.net/cypherpunk/crypto-anarchy.html>
+- J. P. Barlow, *A Declaration of the Independence of Cyberspace* — <https://www.eff.org/cyberspace-independence>
+- David Golumbia, *The Politics of Bitcoin: Software as Right-Wing Extremism*, University of Minnesota Press (2016): interpretación crítica.
+- GameKyuubi, *I AM HODLING* (fuente primaria del término, 2013) — <https://bitcointalk.org/index.php?topic=375643.0>
+- Jacob Evans, *Crypto-bros: anthropological and theological perspectives on cryptocurrency* (tesis, Oxford, 2024) — <https://ora.ox.ac.uk/objects/uuid:7c259f61-1032-490c-a076-2fc13446f90c>
+- Merkley et al., *Crypto-influencers*, Review of Accounting Studies (2024) — <https://doi.org/10.1007/s11142-024-09838-4>
+- A. Jagolinzer, *Market and regulatory implications of social identity cohorts*, Review of Accounting Studies (2024) — <https://doi.org/10.1007/s11142-024-09837-5>
+- Auer y Tercero-Lucas, *Distrust or speculation?*, BIS Working Paper 951 — <https://www.bis.org/publ/work951.htm>
+- Cornelli et al., *Crypto shocks and retail losses*, BIS Bulletin 69 — <https://www.bis.org/publ/bisbull69.htm>
+- Makarov y Schoar, *Blockchain Analysis of the Bitcoin Market*, NBER w29396 — <https://www.nber.org/papers/w29396>
+- Feichtinger et al., *The Hidden Shortcomings of (D)AOs* — <https://arxiv.org/abs/2302.12125>
+- Barbereau et al., *Decentralised Finance's timocratic governance* — <https://orbilu.uni.lu/bitstream/10993/54911/1/DeFi%20paper.pdf>
+- Ethereum Foundation, *Hard Fork Completed* (2016) — <https://blog.ethereum.org/2016/07/20/hard-fork-completed>
+- BIP 141, *Segregated Witness* — <https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki>
+- BIP 148, activación obligatoria de SegWit por los usuarios — <https://github.com/bitcoin/bips/blob/master/bip-0148.mediawiki>
+- Uniswap Labs, *Introducing UNI* — <https://blog.uniswap.org/uni>
+
 ## Actualidad del ecosistema (hitos recientes)
 
 El contenido se mantiene al día con la hoja de ruta de Ethereum y del ecosistema.

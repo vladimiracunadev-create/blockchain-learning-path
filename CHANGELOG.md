@@ -5,6 +5,17 @@ y el versionado [SemVer](https://semver.org/lang/es/).
 
 ## [No publicado]
 
+## [0.17.0] · 2026-12-07
+
+### Añadido
+
+- Historia, cultura y comunidades del ecosistema integradas en las clases 1, 2, 10, 18, 24, 39 y 58: cypherpunks y criptoanarquismo, historia cultural de Bitcoin, soberanía monetaria, taxonomía de participantes, jerga e identidad colectiva, distribución de tokens, gobierno social de las DAO y categorías sociales en datos on-chain, con ejercicios y fuentes.
+- Sección «Historia, cultura y comunidades» en el glosario y la bibliografía, y auditoría 2026-12-07.
+
+### Cambiado
+
+- Capacitor 9 (los trabajos de Android usan Node 24), `puppeteer-core` 26 y otras actualizaciones de dependencias.
+
 ### Corregido
 
 - Servidores locales del panel y de la app de escritorio: guard de rutas más estricto y lectura sin comprobación previa, para atender cuatro alertas de CodeQL.

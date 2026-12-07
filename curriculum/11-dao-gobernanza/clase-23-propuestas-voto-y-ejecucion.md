@@ -85,6 +85,9 @@ Profundiza en la [unidad 05 de criptografía aplicada](../../criptografia-aplica
 - Snapshot, *Documentación* — <https://docs.snapshot.org/>
 - Voshmgir, *Token Economy* — <https://github.com/Token-Economy-Book/3rdEdition-English>
 - Fuente primaria: OpenZeppelin Governor y Compound Governor Bravo (documentación enlazada arriba) — <https://docs.openzeppelin.com/contracts/governance>
+- Ethereum Foundation, *Hard Fork Completed* (2016) — <https://blog.ethereum.org/2016/07/20/hard-fork-completed>
+- Feichtinger et al., *The Hidden Shortcomings of (D)AOs* — <https://arxiv.org/abs/2302.12125>
+- Barbereau et al., *Decentralised Finance's timocratic governance* — <https://orbilu.uni.lu/bitstream/10993/54911/1/DeFi%20paper.pdf>
 
 Consulta además la [bibliografía razonada](../../docs/bibliografia.md), que declara procedencia y uso.
 

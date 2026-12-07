@@ -1,7 +1,7 @@
 {
   "name": "@blockchain-course/desktop",
   "productName": "Blockchain Learning Path",
-  "version": "0.16.0",
+  "version": "0.17.0",
   "private": true,
   "description": "Curso completo de blockchain para leer sin conexión en Windows",
   "author": "Vladimir Acuña",
@@ -12,7 +12,7 @@
     "dist": "electron-builder --win --publish never"
   },
   "devDependencies": {
-    "electron": "^45.4.1",
+    "electron": "^45.6.1",
     "electron-builder": "^26.18.0"
   },
   "build": {

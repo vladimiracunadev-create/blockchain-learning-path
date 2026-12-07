@@ -17,6 +17,7 @@ decisiones que se tomaron a partir de él. Está aquí para que cualquiera pueda
 | [Plan de migración](MIGRATION_PLAN.md) | ¿Cómo se ejecutó sin romper nada? |
 | [Rutas profesionales · auditoría 2026-10-12](PROFESSIONAL_PATHS_2026-10-12.md) | ¿Cómo se investigaron, consolidaron, mapearon e integraron roles sin duplicar el currículo? |
 | [Criptografía aplicada · auditoría 2026-12-02](CRYPTO_2026-12-02.md) | ¿Qué criptografía había, qué faltaba, qué se probó y qué riesgo queda? |
+| [Historia, cultura y comunidades · auditoría 2026-12-07](CULTURA_2026-12-07.md) | ¿Qué faltaba sobre cultura blockchain, dónde se integró y con qué fuentes? |
 
 ## Resumen en cinco líneas
 
