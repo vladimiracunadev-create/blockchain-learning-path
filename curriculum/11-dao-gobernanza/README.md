@@ -280,7 +280,7 @@ Diseña e implementa una DAO en la que una propuesta crítica requiera votación
 - Fuente primaria: OpenZeppelin Governor y Compound Governor Bravo (documentación enlazada arriba) — <https://docs.openzeppelin.com/contracts/governance>
 - Ethereum Foundation, *Hard Fork Completed* (2016) — <https://blog.ethereum.org/2016/07/20/hard-fork-completed>
 - Feichtinger et al., *The Hidden Shortcomings of (D)AOs* — <https://arxiv.org/abs/2302.12125>
-- Barbereau et al., *Decentralised Finance's timocratic governance* — <https://orbilu.uni.lu/bitstream/10993/54911/1/DeFi%20paper.pdf>
+- Barbereau et al., *Decentralised Finance's timocratic governance*, Technology in Society (2023) — <https://doi.org/10.1016/j.techsoc.2023.102251>
 
 ## ✅ Criterio de dominio
 
